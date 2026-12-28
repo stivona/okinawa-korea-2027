@@ -120,5 +120,86 @@ export default {
         "emoji": "\ud83e\uddf1"
       }
     ]
+  },
+  "my6ou3pa-f3d3aace": {
+    "lane": "5",
+    "title": "HAUS NOWHERE, Gentle Monster's Seongsu flagship",
+    "summary": "A multi-floor eyewear store that feels more like an art show, with giant installations. It's free to walk in and right in the Seongsu caf\u00e9 area.",
+    "note": "Open daily 11 am to 9 pm, according to Devon.",
+    "emoji": "\ud83d\udd76\ufe0f",
+    "image": null,
+    "by": "Devon"
+  },
+  "my6os2x1-c281a225": {
+    "lane": "6",
+    "title": "Gentle Monster Sinsa flagship on Garosu-gil",
+    "summary": "The eyewear brand's showroom store with a striking, installation-style interior, on Garosu-gil's leafy shopping street in Sinsa.",
+    "note": "Sinsa is south of the river in Gangnam, so it could also pair with COEX on Day 3.",
+    "emoji": "\ud83d\udd76\ufe0f",
+    "image": null,
+    "by": "Devon"
+  },
+  "my6o3he9-994c5058": {
+    "lane": "17",
+    "title": "mui, a small inn and caf\u00e9 in Nanjo",
+    "summary": "A cozy couple-run inn with a caf\u00e9 and a lounge around a sunken hearth, in Nanjo near Okinawa World. Visitors can stop by the caf\u00e9 Monday to Wednesday afternoons.",
+    "note": "It's also a stay idea if you want a quiet night in the south instead of Naha.",
+    "emoji": "\ud83c\udf75",
+    "image": null,
+    "by": "Shannon"
+  },
+  "my6o0hkd-91ec5a1c": {
+    "lane": "16",
+    "title": "Snorkeling or diving",
+    "summary": "Time in the water to see coral and sea turtles. The Kerama Islands on Day 16 have some of Okinawa's clearest water.",
+    "note": "Day 16 already has a beach and snorkel stop. A dive would need a booking with a local shop, so tell me if you want me to look for one.",
+    "emoji": "\ud83e\udd3f",
+    "image": null,
+    "by": "Shannon"
+  },
+  "my6o259a-e3024834": {
+    "lane": "inbox",
+    "title": "TikTok video 1 of 5",
+    "summary": "A TikTok video Shannon shared. I couldn't open it, so I don't know yet what place it shows.",
+    "note": "Tell me the place or activity and I'll put it on a day.",
+    "emoji": "\ud83c\udfac",
+    "image": null,
+    "by": "Shannon"
+  },
+  "my6ogncq-dc0ceb9c": {
+    "lane": "inbox",
+    "title": "TikTok video 2 of 5",
+    "summary": "A TikTok video Shannon shared. I couldn't open it, so I don't know yet what place it shows.",
+    "note": "Tell me the place or activity and I'll put it on a day.",
+    "emoji": "\ud83c\udfac",
+    "image": null,
+    "by": "Shannon"
+  },
+  "my6ogwuh-df00fd5a": {
+    "lane": "inbox",
+    "title": "TikTok video 3 of 5",
+    "summary": "A TikTok video Shannon shared. I couldn't open it, so I don't know yet what place it shows.",
+    "note": "Tell me the place or activity and I'll put it on a day.",
+    "emoji": "\ud83c\udfac",
+    "image": null,
+    "by": "Shannon"
+  },
+  "my6oh6hl-d9733dbe": {
+    "lane": "inbox",
+    "title": "TikTok video 4 of 5",
+    "summary": "A TikTok video Shannon shared. I couldn't open it, so I don't know yet what place it shows.",
+    "note": "Tell me the place or activity and I'll put it on a day.",
+    "emoji": "\ud83c\udfac",
+    "image": null,
+    "by": "Shannon"
+  },
+  "my6ohfu6-ed3c7c38": {
+    "lane": "inbox",
+    "title": "TikTok video 5 of 5",
+    "summary": "A TikTok video Shannon shared. I couldn't open it, so I don't know yet what place it shows.",
+    "note": "Tell me the place or activity and I'll put it on a day.",
+    "emoji": "\ud83c\udfac",
+    "image": null,
+    "by": "Shannon"
   }
 };
