@@ -105,3 +105,6 @@ A custom connector lets someone's own Claude read the plan and make changes: too
 - Wrong or missing token returns 404. To turn one person off or change their address: delete or upsert that one variable (sensitive, production+preview), then redeploy; the others keep working.
 - Plain Streamable HTTP, JSON responses, no sessions, no OAuth. Tested locally with the official MCP TypeScript SDK client, and live on Dec 27 from a Vercel Sandbox (initialize, tools/list, get_plan, list_ideas, a bad-day error) for both Austin's and Devon's addresses.
 - Adding it in Claude Duet: Settings > Plugins (or Connections) > Add custom connector, paste the address. In regular Claude: Settings > Connectors > Add custom connector.
+
+## Comment copy (Dec 28)
+Shannon's page comments work on a preview copy, not the live site. The comment copy now has a stable address: https://okinawa-korea-2027-git-comment-copy-shannon-tivonas-projects.vercel.app (it reads the same plan data as the live site). To bring it up to the current code: `git push origin main:comment-copy --force`, then Vercel `create_deployment` with forceNew 1 and `gitSource {type: github, org: stivona, repo: okinawa-korea-2027, ref: comment-copy}` and no target (a push alone builds nothing when the commit is already live). Check /api/health on it.
