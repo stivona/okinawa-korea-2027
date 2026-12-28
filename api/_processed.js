@@ -1,0 +1,124 @@
+// Sorted ideas. Key = idea id from /api/ideas. The board applies each entry once, on the next load after a deploy.
+// Fields: lane ("1".."18" or "inbox"), title (short, own words), summary (one plain sentence, own words),
+// optional: emoji (fallback picture), image (https picture URL, or null to use the emoji), link, note,
+// cards: [ {lane, title, summary, emoji, link} ] to split a pasted list into several cards.
+export default {
+  "my6culjk-8717ae00": {
+    "lane": "16",
+    "title": "Ishigaki firefly night walk",
+    "summary": "A guided evening walk on Ishigaki Island to see tiny glowing fireflies, which come out from March to June.",
+    "note": "Ishigaki is a 1-hour flight from Naha, so this means swapping the Kerama day or adding a few nights there.",
+    "emoji": "\u2728",
+    "image": null,
+    "link": "https://ishigaki-pipi.com/en/ishigakijima-firefly",
+    "by": "Someone"
+  },
+  "my6dc97j-7c644a44": {
+    "lane": "16",
+    "title": "Yubu Island by water buffalo cart",
+    "summary": "Ride a water buffalo cart across the shallow sea to Yubu, a tiny garden island next to Iriomote, while the guide plays the sanshin.",
+    "note": "Iriomote is a ferry ride from Ishigaki, so this pairs with the firefly walk if you add a few nights out there.",
+    "emoji": "\ud83d\udc03",
+    "image": null,
+    "link": "https://www.japan.travel/en/spot/472/",
+    "by": "Austin"
+  },
+  "my6d1g81-b1c8e968": {
+    "lane": "1",
+    "title": "RYSE hotel in Hongdae (stay idea)",
+    "summary": "A design-led boutique hotel in Seoul's lively Hongdae area, with a rooftop bar and art shows.",
+    "note": "An idea for the Seoul base. Hongdae is on the airport train line, but farther from the palaces than Jongno.",
+    "emoji": "\ud83c\udfe8",
+    "image": null,
+    "link": "https://rysehotel.com/",
+    "by": "Someone"
+  },
+  "plan-2026-12-27-flight-buffer": {
+    "change": {
+      "text": "Move important events away from flight days in case of delays",
+      "by": "Shannon",
+      "status": "done",
+      "note": "The pottery class moved from Day 2 to Day 4, and the glassmaking moved from Day 12 to Day 13 (the aquarium day moved to Day 12). No must-do is on or next to a flight day now."
+    },
+    "moves": [
+      { "card": "p-2-2", "lane": "4", "position": 2 },
+      { "card": "p-12-1", "lane": "13", "position": 1 },
+      { "card": "p-12-2", "lane": "13", "position": 2 },
+      { "card": "p-13-1", "lane": "12", "position": 1 },
+      { "card": "p-13-2", "lane": "12", "position": 2 }
+    ]
+  },
+  "my6l7yf8-ef43301d": {
+    "lane": "3",
+    "title": "Starfield Library at COEX",
+    "summary": "A huge two-story wall of open bookshelves in the middle of COEX Mall in Gangnam. It's free to wander in and a great photo stop.",
+    "note": "COEX is a short ride from Seokchon Lake and Lotte World Tower.",
+    "emoji": "\ud83d\udcda",
+    "image": null,
+    "by": "Devon"
+  },
+  "my6l61vw-b42b527c": {
+    "lane": "3",
+    "title": "Dongdaemun Design Plaza (DDP)",
+    "summary": "Zaha Hadid's swooping silver building and plaza, free to walk around and lit up nicely at night.",
+    "note": "DDP is near Gwangjang Market, so it could also pair with Day 4.",
+    "emoji": "\ud83c\udfdb\ufe0f",
+    "image": null,
+    "by": "Devon"
+  },
+  "my6l2ced-72d76e3e": {
+    "lane": "4",
+    "title": "Myeongdong night market and Myeongdong Kyoja",
+    "summary": "Evening street-food stalls in Myeongdong, plus noodles and dumplings at Myeongdong Kyoja, a long-loved spot listed in the Michelin Guide.",
+    "note": "Myeongdong sits at the foot of Namsan, so it fits right after N Seoul Tower at sunset.",
+    "emoji": "\ud83c\udf62",
+    "image": null,
+    "by": "Devon"
+  },
+  "my6kzrks-6c87e8f4": {
+    "lane": "2",
+    "title": "Ikseon-dong hanok lanes and salt bread",
+    "summary": "Narrow lanes of old hanok houses turned into caf\u00e9s and little shops, with famous salt bread bakeries. Insadong is right next door.",
+    "note": "A short walk from the palaces, so it fits the Day 2 hanok theme.",
+    "emoji": "\ud83e\udd50",
+    "image": null,
+    "by": "Devon"
+  },
+  "my6kspzt-fc4620d7": {
+    "by": "Devon",
+    "cards": [
+      {
+        "lane": "5",
+        "title": "Onion caf\u00e9",
+        "summary": "A popular caf\u00e9 in an old industrial building, known for its pastries. It fits right in with the Seongsu caf\u00e9 streets.",
+        "emoji": "\u2615"
+      },
+      {
+        "lane": "6",
+        "title": "Hongdae and Gyeongui Line Forest Park",
+        "summary": "Young, lively Hongdae with street performers and shops, next to a long, leafy park built on an old rail line.",
+        "emoji": "\ud83c\udfb8"
+      },
+      {
+        "lane": "3",
+        "title": "Gangnam Style hands statue",
+        "summary": "A quick, silly photo stop with the giant bronze hands outside COEX, steps from Starfield Library.",
+        "emoji": "\ud83d\udd7a"
+      },
+      {
+        "lane": "inbox",
+        "title": "Changdeokgung Palace",
+        "summary": "A calmer palace than Gyeongbokgung, with a famous rear garden you can visit on a guided tour.",
+        "note": "Day 2 already has one palace. This could replace it, or go on the free day.",
+        "emoji": "\ud83c\udfef"
+      },
+      {
+        "lane": "inbox",
+        "title": "Seoul City Wall walk",
+        "summary": "A walk along the old stone city wall, with views over the rooftops. The Naksan stretch starts near Dongdaemun.",
+        "note": "Needs a day with some free time, maybe the free day or with DDP.",
+        "emoji": "\ud83e\uddf1"
+      }
+    ]
+  }
+};

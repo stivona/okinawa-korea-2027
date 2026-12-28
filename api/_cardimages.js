@@ -1,0 +1,227 @@
+// Card pictures: each place's preview picture from its own official page (tourism board or listing),
+// shown straight from that page's image address, with the page credited on the card's back.
+// Keyed by card id. Bump v to apply a changed picture again.
+export default {
+ "p-2-1": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/98/3487598_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740",
+  "v": 1
+ },
+ "p-2-3": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/04/3304404_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=97932&menuSn=351",
+  "v": 1
+ },
+ "p-4-1": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/81/2668981_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=586&vcontsId=106345",
+  "v": 1
+ },
+ "p-4-2": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/95/3025695_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=88026",
+  "v": 1
+ },
+ "p-8-1": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/91/3365491_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=72894&menuSn=351",
+  "v": 1
+ },
+ "p-3-2": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/66/3092766_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=65854",
+  "v": 1
+ },
+ "p-5-2": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource_photo/99/3580599_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=95429&menuSn=351",
+  "v": 1
+ },
+ "p-7-2": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/47/4105447_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?menuSn=351&vcontsId=111053",
+  "v": 1
+ },
+ "p-8-2": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/13/2941313_image2_1.bmp",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=69318",
+  "v": 1
+ },
+ "p-9-1": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/03/2678603_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94395",
+  "v": 1
+ },
+ "i-my6dc97j-7c644a44": {
+  "image": "https://res-2.cloudinary.com/jnto/image/upload/w_1000,h_667,c_fill,f_auto,fl_lossy,q_auto/v1514405449/okinawa/Okinawa1979_1",
+  "source": "Japan National Tourism Organization",
+  "page": "https://www.japan.travel/en/spot/472/",
+  "v": 1
+ },
+ "p-3-1": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/28/3048728_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=83866&menuSn=351",
+  "v": 1
+ },
+ "p-5-1": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/06/4095806_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=112801&menuSn=351",
+  "v": 1
+ },
+ "p-5-3": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/49/3096149_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=91020&menuSn=351",
+  "v": 1
+ },
+ "p-6-2": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/28/3095328_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=111173&menuSn=351",
+  "v": 1
+ },
+ "p-7-3": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/99/3546099_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=34413&menuSn=351",
+  "v": 1
+ },
+ "p-8-3": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/45/3311245_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=111074",
+  "v": 1
+ },
+ "p-9-2": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/75/3029075_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=33871",
+  "v": 1
+ },
+ "p-10-1": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/11/3413711_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=60283&menuSn=351",
+  "v": 1
+ },
+ "p-10-2": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/65/2687365_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=60296",
+  "v": 1
+ },
+ "p-10-3": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/08/1572808_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110962",
+  "v": 1
+ },
+ "i-my6kzrks-6c87e8f4": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/54/3497254_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=14709&menuSn=351",
+  "v": 1
+ },
+ "i-my6l61vw-b42b527c": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/75/3025775_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=67162&menuSn=351",
+  "v": 1
+ },
+ "i-my6l7yf8-ef43301d": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/17/2507817_image2_1.JPG",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=60729&menuSn=351",
+  "v": 1
+ },
+ "i-my6l2ced-72d76e3e": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/96/3548996_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88011",
+  "v": 1
+ },
+ "i-my6kspzt-fc4620d7-2": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/69/2933269_image2_1.JPG",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=14663",
+  "v": 1
+ },
+ "i-my6kspzt-fc4620d7-4": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/03/3092503_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=94399&menuSn=351",
+  "v": 1
+ },
+ "i-my6kspzt-fc4620d7-5": {
+  "image": "https://tong.visitkorea.or.kr/cms/resource/28/3506728_image2_1.jpg",
+  "source": "VISITKOREA",
+  "page": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=106941",
+  "v": 1
+ },
+ "p-2-2": {
+  "image": "https://mediaim.expedia.com/localexpert/52939069/bb2d1533-4050-433e-9903-3b3e3e4346a4.jpg",
+  "source": "Expedia listing",
+  "page": "https://www.expedia.com/things-to-do/seoul-korean-moon-jar-pottery-workshop-with-tea-music.a52939069.activity-details",
+  "v": 1
+ },
+ "p-13-1": {
+  "image": "https://res-1.cloudinary.com/jnto/image/upload/w_1000,h_667,c_fill,f_auto,fl_lossy,q_auto/v1648108505/okinawa/H_00376_001",
+  "source": "Japan National Tourism Organization",
+  "page": "https://www.japan.travel/en/spot/581/",
+  "v": 1
+ },
+ "p-12-2": {
+  "image": "https://visitokinawajapan.com/wp-content/uploads/2024/02/de989_kv_onna-coast-cape-manzamo-1-1024x683.webp",
+  "source": "Visit Okinawa Japan",
+  "page": "https://visitokinawajapan.com/destinations/okinawa-main-island/northern-okinawa-main-island/onna-coast/",
+  "v": 1
+ },
+ "p-14-1": {
+  "image": "https://res-4.cloudinary.com/jnto/image/upload/w_1000,h_667,c_fill,f_auto,fl_lossy,q_auto/v1648203087/okinawa/M_01250_001",
+  "source": "Japan National Tourism Organization",
+  "page": "https://www.japan.travel/en/spot/586/",
+  "v": 1
+ },
+ "p-14-2": {
+  "image": "https://visitokinawajapan.com/wp-content/uploads/2024/02/di143_kv_nakijin-castle-ruins-1024x684.webp",
+  "source": "Visit Okinawa Japan",
+  "page": "https://visitokinawajapan.com/discover/world-heritage-top/nakijin-castle-ruins/",
+  "v": 1
+ },
+ "p-15-1": {
+  "image": "https://res-3.cloudinary.com/jnto/image/upload/w_1000,h_667,c_fill,f_auto,fl_lossy,q_auto/v1514405417/okinawa/Okinawa1961_2",
+  "source": "Japan National Tourism Organization",
+  "page": "https://www.japan.travel/en/spot/574/",
+  "v": 1
+ },
+ "p-15-3": {
+  "image": "https://res-2.cloudinary.com/jnto/image/upload/w_1000,h_667,c_fill,f_auto,fl_lossy,q_auto/v1514406524/okinawa/Okinawa1946_2",
+  "source": "Japan National Tourism Organization",
+  "page": "https://www.japan.travel/en/spot/587/",
+  "v": 1
+ },
+ "p-16-2": {
+  "image": "https://res-3.cloudinary.com/jnto/image/upload/w_1000,h_667,c_fill,f_auto,fl_lossy,q_auto/v1508596610/okinawa/Okinawa1988_1",
+  "source": "Japan National Tourism Organization",
+  "page": "https://www.japan.travel/en/spot/556/",
+  "v": 1
+ },
+ "p-17-2": {
+  "image": "https://visitokinawajapan.com/wp-content/uploads/2024/02/de36_kv_senaga-island-umikaji-terrace-1024x683.webp",
+  "source": "Visit Okinawa Japan",
+  "page": "https://visitokinawajapan.com/destinations/okinawa-main-island/southern-okinawa-main-island/senaga-island/",
+  "v": 1
+ }
+};

@@ -1,0 +1,67 @@
+/* Top bar, redesigned: one white pill with the Add button inside */
+.quick-link { position: relative; z-index: 2; display: flex; align-items: center; gap: 6px; width: 100%; max-width: 600px; height: 56px; margin: 28px 0 6px; padding: 5px 5px 5px 22px; background: #fff; border: 0; border-radius: 999px; box-shadow: 0 10px 30px rgba(20, 40, 60, .18); backdrop-filter: none; transition: box-shadow .2s ease; }
+.quick-link:focus-within { box-shadow: 0 10px 30px rgba(20, 40, 60, .18), 0 0 0 4px rgba(255, 255, 255, .45); }
+.quick-link input#quick-link-input { flex: 1 1 auto; min-width: 0; height: 100%; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--ink); font: inherit; font-size: 1rem; outline: none; box-shadow: none; -webkit-appearance: none; appearance: none; text-overflow: ellipsis; }
+.quick-link input#quick-link-input:focus, .quick-link input#quick-link-input:focus-visible { outline: none; }
+.quick-link input#quick-link-input::placeholder { color: #8a8f98; opacity: 1; }
+.quick-link .btn.primary { flex: none; height: 46px; padding: 0 24px; background: var(--sea); color: #fff; box-shadow: none; font-size: .98rem; }
+.quick-link .btn.primary:hover { transform: none; background: var(--sea-deep); }
+.quick-link .btn.primary:focus-visible { outline: 2px solid var(--sea-deep); outline-offset: 2px; }
+.petals { display: none; }
+@media (max-width: 520px) {
+  .quick-link { height: 52px; margin-top: 22px; padding-left: 18px; }
+  .quick-link input#quick-link-input { font-size: 16px; }
+  .quick-link .btn.primary { height: 42px; padding: 0 18px; }
+}
+
+/* Page comments, Dec 28 */
+#intro:empty { display: none; }
+#inbox { display: none !important; }
+.notes-card { position: relative; }
+.notes-icon { position: absolute; top: 22px; right: 24px; z-index: 1; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: .85rem; font-weight: 700; line-height: 1; background: var(--sea-soft); color: var(--sea-deep); pointer-events: auto; cursor: default; }
+.notes-icon.typing, .notes-icon.saving { background: #f1ece3; color: var(--muted); }
+.notes-icon.error { background: #fde2e1; color: #b42318; }
+.notes-card textarea { padding-right: 48px; }
+.notes-foot:not(:has(button:not([hidden]))) { display: none; }
+.stay { margin: 12px 0 0; font-size: .88rem; color: var(--ink); border-radius: 14px; padding: 10px 12px; }
+.stay.open { background: #fffaf3; border: 1.5px dashed #e3cfa9; }
+.stay.chosen { background: #fff; border: 1.5px solid var(--leg-color, #1f9e95); box-shadow: 0 2px 8px rgba(30,40,60,.06); }
+.stay-head { display: flex; align-items: center; gap: 8px; }
+.stay-icon { font-size: 1rem; }
+.stay-label { font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.stay-tbd { margin-left: auto; font-size: .75rem; font-weight: 700; color: #9a6b00; background: #fff1cc; border-radius: 999px; padding: 2px 8px; }
+.stay-badge { margin-left: auto; font-size: .75rem; font-weight: 700; color: #0f6b5f; background: #dff5ef; border-radius: 999px; padding: 2px 8px; }
+.stay-name { display: block; margin-top: 4px; font-weight: 600; }
+.stay-name a { color: var(--ink); text-decoration-color: rgba(0,0,0,.25); }
+.stay-list { list-style: none; margin: 8px 0 0; padding: 0 !important; display: grid; gap: 8px; }
+.stay-sugg { margin: 0; display: grid; gap: 2px; padding: 8px 10px; background: rgba(255,255,255,.7); border: 1px dashed #ead9bb; border-radius: 10px; opacity: .92; }
+.stay-sugg .stay-name { margin-top: 0; font-weight: 600; }
+.stay-sugg-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.stay-note { display: block; font-size: .8rem; color: var(--muted); margin: 2px 0 0; }
+.sugg { font-size: .66rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: #7a5a00; background: #fff4d6; border-radius: 999px; padding: 1px 7px; }
+.stay-lock, .stay-change { font: inherit; font-size: .78rem; font-weight: 600; color: var(--sea-deep, #0f6b5f); background: #fff; border: 1px solid var(--line, #e5e0d8); border-radius: 999px; padding: 3px 10px; cursor: pointer; }
+.stay-lock:hover, .stay-change:hover { background: #f1faf7; }
+.stay-change { margin-top: 8px; }
+#idea-filters .leg-tab { font: inherit; font-size: .9rem; }
+
+/* Page jumps land in the right place, and a card is only as tall as the side you're looking at */
+.base, #ideas { content-visibility: visible; contain-intrinsic-size: none; }
+.act:not(.flipped) .back, .act.flipped .front { max-height: 0; padding-top: 0; padding-bottom: 0; border-width: 0; overflow: hidden; }
+
+/* Dec 28 (Shannon's comments): no "Last change" line, no Suggested changes section; Undo and history stay, small. */
+#changes { display: none !important; }
+.change-bar .change-text, .change-bar .who-link { display: none; }
+.change-bar { position: static; justify-content: flex-end; padding: 0; margin: 0 0 14px; background: none; border: 0; box-shadow: none; }
+.change-bar .change-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+
+/* Dec 28, second round of Shannon's comments */
+#change-bar { display: none !important; }
+#plan .section-head > p.muted { display: none; }
+.base-head p.muted { display: none; }
+.stats { flex-wrap: nowrap; gap: 0; justify-content: space-between; max-width: 600px; }
+.stats div { flex: 0 1 auto; min-width: 0; }
+.stats span { white-space: nowrap; }
+@media (max-width: 420px) {
+  .stats strong { font-size: 1.6rem; }
+  .stats span { font-size: .74rem; }
+}
