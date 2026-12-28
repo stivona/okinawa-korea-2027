@@ -4,6 +4,7 @@ import processed from './_processed.js';
 import photos from './_photos.js';
 import plan from './_plan.js';
 import cardImages from './_cardimages.js';
+import cardSummaries from './_summaries.js';
 import { clean, safeLink, readBlobJson, writeBlobJson } from './_lib.js';
 
 const BOARD = 'board/current.json';
@@ -60,6 +61,18 @@ function applyCardImages(board) {
     card.image = image;
     card.credit = { author: clean(ph.source, 60), license: '', page: safeLink(ph.page) || '' };
     card.imageV = v;
+    changed = true;
+  }
+  return changed;
+}
+
+function applySummaries(board) {
+  let changed = false;
+  for (const [id, text] of Object.entries(cardSummaries)) {
+    const card = board.cards[id];
+    const sentence = clean(text, 240);
+    if (!card || !sentence || card.summary === sentence) continue;
+    card.summary = sentence;
     changed = true;
   }
   return changed;
@@ -149,6 +162,7 @@ export async function withBoard(mutate) {
     if (applyProcessed(board)) changed = true;
     if (applyPhotos(board)) changed = true;
     if (applyCardImages(board)) changed = true;
+    if (applySummaries(board)) changed = true;
     const result = mutate ? mutate(board) : {};
     if (result && result.error) return result;
     if (changed || (result && result.changed)) {

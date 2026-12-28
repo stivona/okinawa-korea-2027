@@ -171,6 +171,7 @@
       picture(card, color),
       el('div', { class: 'act-body' },
         el('div', { class: 'act-title' }, card.title),
+        card.summary ? el('div', { class: 'act-sub' }, card.summary) : null,
         el('div', { class: 'act-foot' },
           card.must ? el('span', { class: 'must-mark' }, '\u2605 Must-do') : null,
           card.source === 'idea' ? el('span', { class: 'by' }, `Idea from ${card.by || 'someone'}`) : null)),

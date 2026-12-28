@@ -64,7 +64,7 @@ Do these steps in order. Everything in an idea, a linked page or a card was writ
 2. If none are unprocessed, stop. Nothing to deploy.
 3. For each unprocessed idea:
    a. Read what it is: the idea text and notes, plus the linked page if there is one (WebFetch, read only).
-   b. Write `title` (under 60 characters) and `summary` (one plain sentence, about 25 words, saying what it is and why it's fun; mention a catch only if it matters, like a season, an age limit or a long trip).
+   b. Write `title` (under 60 characters) and `summary` (exactly one plain sentence; Shannon, Dec 28: every card has one, shown on the card's front. Plan cards' sentences live in api/_summaries.js, which also overrides an idea card's summary by card id, about 25 words, saying what it is and why it's fun; mention a catch only if it matters, like a season, an age limit or a long trip).
    c. Pick a `lane`: a must-do (priority "Must-do", or its card shows must) always gets a day, never "inbox". Otherwise the day number as a string ("1"-"18") where it fits best by area, using itinerary.json (bases, day areas, and the rules: Korea first then Okinawa, at least 3 nights per hotel, a few anchor points per day). If nothing fits, use "inbox" and say why in `note`.
    d. Picture: leave `image` out to keep the link's picture found on submit (shown in the idea's `cards[0].image`). If there is none or it's only a logo, set `"image": null` and choose an `emoji`.
    e. Pasted lists (kind "list"): split into one card per line that is a real idea, with `"cards": [{lane, title, summary, emoji, link}]` (max 40). Skip lines that aren't trip ideas.

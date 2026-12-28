@@ -65,3 +65,6 @@
   .stats strong { font-size: 1.6rem; }
   .stats span { font-size: .74rem; }
 }
+
+/* Dec 28: a one-sentence description on the front of every card */
+.act-sub { margin-top: 2px; font-size: .8rem; line-height: 1.35; color: #4a5462; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
