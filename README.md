@@ -113,5 +113,7 @@ Shannon's page comments work on a preview copy, not the live site. The comment c
 - Shannon's words: "Pretty much every morning should start with a cute coffee shop", "Unless we are far away from that sort of thing and that is fine."
 - When building or changing a day, put a charming, well-reviewed café near that day's first stop as its first card. It should work with a stroller (ground floor or an elevator, room to sit). Leave it out on travel days, early ferry or class mornings, and remote island or beach days.
 - Title cards "Morning coffee: <name>, <area>". Include opening time and source in the note, and a photo from an official tourism page or the café's own listing.
+- Shannon, Dec 28: "No need to nail down the exact one just make sure pretty much every day has a coffee option by the end". A general "Coffee near here" card with a map search is fine when no specific café is picked.
 - Dec 28 picks: Day 2 Tailor Coffee (Seochon), Day 5 Onion (moved to top), Day 6 Coffee Fiel (Sinsa), Day 9 Terarosa (Gyeongju), Day 10 Café 385 (Yeongdo), Day 17 Hamabe no Chaya (Nanjo). No café yet on Days 3, 4 and 8, because none was found that could be checked as stroller-friendly and open in the morning.
 - To move a card to the top of a day, use a change entry with "moves" (position 1). See "plan-2026-12-28-coffee" in api/_processed.js.
+- Dec 28 later: general coffee cards added first on Days 3, 4, 7, 8, 11, 12, 13, 14, 15, 16. Only Day 1 (arrival) and Day 18 (flight home) have none.

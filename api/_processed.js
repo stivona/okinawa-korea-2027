@@ -386,5 +386,150 @@ export default {
         "position": 1
       }
     ]
+  },
+  "coffee2-20261228": {
+    "by": "Claude",
+    "cards": [
+      {
+        "lane": "3",
+        "title": "Coffee on Songnidan-gil",
+        "summary": "A lane of small caf\u00e9s and bakeries just east of Seokchon Lake, an easy first stop before the blossom walk.",
+        "note": "Visit Korea suggests Oh, Linzi there for egg sandwiches. Small caf\u00e9s here can have a wait.",
+        "emoji": "\u2615",
+        "link": "https://www.google.com/maps/search/?api=1&query=cafe+Songnidan-gil+Songpa+Seoul"
+      },
+      {
+        "lane": "4",
+        "title": "Coffee in Ikseon-dong: Seoul Coffee",
+        "summary": "A hanok caf\u00e9 in the old Ikseon-dong lanes, a short walk from Gwangjang Market, known for red bean butter bread.",
+        "note": "Opens 11 am, per Visit Seoul, so it works best after the market.",
+        "emoji": "\u2615",
+        "link": "https://english.visitseoul.net/area/Seoul-Coffee-Ikseon-Branch/ENP039310"
+      },
+      {
+        "lane": "7",
+        "title": "Coffee at Seoul Station before the train",
+        "summary": "A quick coffee and pastry at Seoul Station before the fast train to Busan.",
+        "note": "The station has plenty of chain caf\u00e9s and bakeries.",
+        "emoji": "\u2615",
+        "link": "https://www.google.com/maps/search/?api=1&query=cafe+Seoul+Station"
+      },
+      {
+        "lane": "8",
+        "title": "Coffee in Gamcheon Culture Village",
+        "summary": "One of the little rooftop or hillside caf\u00e9s in Gamcheon, with views over the painted houses.",
+        "note": "The village has many small caf\u00e9s, so we can pick one when we get there.",
+        "emoji": "\u2615",
+        "link": "https://www.google.com/maps/search/?api=1&query=cafe+Gamcheon+Culture+Village+Busan"
+      },
+      {
+        "lane": "11",
+        "title": "Coffee at Gimhae Airport before the flight",
+        "summary": "A coffee and snack at Busan's airport before the short flight to Naha.",
+        "note": "Gimhae's international terminal has caf\u00e9s before and after security.",
+        "emoji": "\u2615",
+        "link": "https://www.google.com/maps/search/?api=1&query=cafe+Gimhae+International+Airport"
+      },
+      {
+        "lane": "12",
+        "title": "Coffee in Motobu near the aquarium",
+        "summary": "A coffee stop in Motobu town on the drive up to the aquarium.",
+        "note": "It's about an hour's drive from Onna, so this can also be a stop on the way back.",
+        "emoji": "\u2615",
+        "link": "https://www.google.com/maps/search/?api=1&query=cafe+Motobu+Okinawa"
+      },
+      {
+        "lane": "13",
+        "title": "Coffee near Onna before glassmaking",
+        "summary": "A coffee near the hotel on the Onna coast before the drive to the Sizuku glass workshop in Yomitan.",
+        "note": "Sizuku's morning session starts at 9:30, so this needs to be quick, or later if we book the 1 pm session.",
+        "emoji": "\u2615",
+        "link": "https://www.google.com/maps/search/?api=1&query=cafe+Onna+Okinawa"
+      },
+      {
+        "lane": "14",
+        "title": "Coffee on Kouri Island",
+        "summary": "A seaside caf\u00e9 on Kouri Island, after crossing the long bridge.",
+        "note": "Japan's tourism site says Kouri has several caf\u00e9s, so we can pick one when we get there.",
+        "emoji": "\u2615",
+        "link": "https://www.google.com/maps/search/?api=1&query=cafe+Kouri+Island+Okinawa"
+      },
+      {
+        "lane": "15",
+        "title": "Coffee near Shuri Castle",
+        "summary": "A coffee near Shuri before walking up to the castle.",
+        "note": "For specialty coffee, Coffee Potohoto in Naha's Sakaemachi Market is a well-known local roaster.",
+        "emoji": "\u2615",
+        "link": "https://www.google.com/maps/search/?api=1&query=cafe+Shuri+Naha+Okinawa"
+      },
+      {
+        "lane": "16",
+        "title": "Coffee by Tomari Port before the ferry",
+        "summary": "A coffee and something to go near Tomari Port before the morning ferry to the Kerama Islands.",
+        "note": "The ferry leaves early, so a takeaway is the easiest.",
+        "emoji": "\u2615",
+        "link": "https://www.google.com/maps/search/?api=1&query=cafe+Tomari+Port+Naha"
+      }
+    ]
+  },
+  "plan-2026-12-28-coffee-2": {
+    "change": {
+      "text": "Give pretty much every day a coffee option",
+      "by": "Shannon",
+      "status": "done",
+      "note": "Every day now starts with a coffee option except Day 1 (arrival) and Day 18 (flight home, which already has a last breakfast)."
+    },
+    "moves": [
+      {
+        "card": "i-coffee2-20261228-1",
+        "lane": "3",
+        "position": 1
+      },
+      {
+        "card": "i-coffee2-20261228-2",
+        "lane": "4",
+        "position": 1
+      },
+      {
+        "card": "i-coffee2-20261228-3",
+        "lane": "7",
+        "position": 1
+      },
+      {
+        "card": "i-coffee2-20261228-4",
+        "lane": "8",
+        "position": 1
+      },
+      {
+        "card": "i-coffee2-20261228-5",
+        "lane": "11",
+        "position": 1
+      },
+      {
+        "card": "i-coffee2-20261228-6",
+        "lane": "12",
+        "position": 1
+      },
+      {
+        "card": "i-coffee2-20261228-7",
+        "lane": "13",
+        "position": 1
+      },
+      {
+        "card": "i-coffee2-20261228-8",
+        "lane": "14",
+        "position": 1
+      },
+      {
+        "card": "i-coffee2-20261228-9",
+        "lane": "15",
+        "position": 1
+      },
+      {
+        "card": "i-coffee2-20261228-10",
+        "lane": "16",
+        "position": 1
+      }
+    ]
   }
 };

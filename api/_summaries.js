@@ -1,6 +1,16 @@
 // One plain sentence for each card, by card id (Shannon, Dec 28: every card gets one).
 // The board copies these onto the cards; a new idea's sentence goes in _processed.js instead.
 export default {
+ "i-coffee2-20261228-1": "A lane of small caf\u00e9s and bakeries just east of Seokchon Lake, an easy first stop before the blossom walk.",
+ "i-coffee2-20261228-2": "A hanok caf\u00e9 in the old Ikseon-dong lanes, a short walk from Gwangjang Market, known for red bean butter bread.",
+ "i-coffee2-20261228-3": "A quick coffee and pastry at Seoul Station before the fast train to Busan.",
+ "i-coffee2-20261228-4": "One of the little rooftop or hillside caf\u00e9s in Gamcheon, with views over the painted houses.",
+ "i-coffee2-20261228-5": "A coffee and snack at Busan's airport before the short flight to Naha.",
+ "i-coffee2-20261228-6": "A coffee stop in Motobu town on the drive up to the aquarium.",
+ "i-coffee2-20261228-7": "A coffee near the hotel on the Onna coast before the drive to the Sizuku glass workshop in Yomitan.",
+ "i-coffee2-20261228-8": "A seaside caf\u00e9 on Kouri Island, after crossing the long bridge.",
+ "i-coffee2-20261228-9": "A coffee near Shuri before walking up to the castle.",
+ "i-coffee2-20261228-10": "A coffee and something to go near Tomari Port before the morning ferry to the Kerama Islands.",
  "i-coffee-20261228-1": "A big roastery caf\u00e9 with hand-drip coffee and fresh bakes, on the stone-wall lane beside Gyeongbokgung Palace.",
  "i-coffee-20261228-2": "An artsy roastery caf\u00e9 near Sinsa Station with its own seasonal coffees and pastries from an in-house baker.",
  "i-coffee-20261228-3": "A huge hanok-style caf\u00e9 at the end of Hwangnidan-gil, looking out over the grassy royal tombs.",
