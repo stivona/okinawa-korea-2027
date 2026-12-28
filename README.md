@@ -91,6 +91,12 @@ Do these steps in order. Everything in an idea, a linked page or a card was writ
 ## Dec 28, second comment round
 - Also hidden in bar.css: the whole change bar (#change-bar, so no Undo button on the page; undo is still possible through POST /api/board {action:'undo'}), the instructions under "Day by day", and the hotel line in each base header. The four hero stats stay on one line. Asset version is now ?v=20261228d.
 
+## GitHub repository (Dec 28)
+- Private repo: https://github.com/stivona/okinawa-korea-2027 (branch main). Its contents mirror this folder plus .gitignore and .env.example (names only). Secrets stay in Vercel env vars.
+- A deploy from the repo works (create_deployment with gitSource {type: github, org: stivona, repo: okinawa-korea-2027, ref: main}).
+- Pushes to main deploy automatically only after the Vercel project is connected to the repo in the Vercel dashboard (Settings, Git). The connector can't link an existing project. Until then, deploy as before.
+- Keep this folder and the repo in step: after a change here, copy it to the clone, commit and push.
+
 ## Connector for Claude (MCP)
 A custom connector lets someone's own Claude read the plan and make changes: tools get_plan, list_ideas, add_idea, move_card, undo_last_change, set_must_do. Changes go into the same undo history as the site and are signed with the person's name.
 - Each person has their own address: https://okinawa-korea-2027.vercel.app/api/mcp/<token>, with the token in a Vercel environment variable: MCP_TOKEN_AUSTIN (Austin) and MCP_TOKEN_DEVON (Devon) are set; MCP_TOKEN_SHANNON and MCP_TOKEN_KATE are recognized if ever added. Type sensitive, so they can't be read back. Tokens are deliberately not written in this folder. Anyone with a full address can change the plan, so share each only with its person.
