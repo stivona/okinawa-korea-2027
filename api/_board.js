@@ -104,8 +104,10 @@ function applyProcessed(board) {
   let changed = false;
   if (!Array.isArray(board.changes)) { board.changes = []; changed = true; }
   for (const lane of laneKeys()) if (!board.lanes[lane]) { board.lanes[lane] = []; changed = true; }
-  for (const [ideaId, p] of Object.entries(processed)) {
-    if (board.applied.includes(ideaId)) continue;
+  // A key like "<idea id>@2" is a later revision of an idea's card; it applies once, like any entry.
+  for (const [entryKey, p] of Object.entries(processed)) {
+    if (board.applied.includes(entryKey)) continue;
+    const ideaId = entryKey.split('@')[0];
     const mainId = `i-${ideaId}`;
     if (p.change) {
       // A change to the plan: record its outcome, and make any card moves it calls for (logged, so Undo works).
@@ -132,7 +134,7 @@ function applyProcessed(board) {
       board.cards[mainId] = cardFromEntry(mainId, ideaId, p, board.cards[mainId]);
       placeCard(board, mainId, p.lane);
     }
-    board.applied.push(ideaId);
+    board.applied.push(entryKey);
     changed = true;
   }
   return changed;

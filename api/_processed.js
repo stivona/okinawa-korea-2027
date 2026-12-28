@@ -201,5 +201,50 @@ export default {
     "emoji": "\ud83c\udfac",
     "image": null,
     "by": "Shannon"
+  },
+  "my6ohfu6-ed3c7c38@2": {
+    "lane": "4",
+    "title": "Seoul day video: Gwangjang, Dongdaemun, Myeongdong",
+    "summary": "A creator's Seoul day with a massage in Gangnam, lunch at Gwangjang Market and shopping in Dongdaemun and Myeongdong. Most of it lines up with Day 4.",
+    "note": "A Gangnam massage could fit Day 3 near COEX if you want one.",
+    "emoji": "\ud83d\udc86",
+    "image": null,
+    "by": "Shannon"
+  },
+  "my6o259a-e3024834@2": {
+    "lane": "15",
+    "title": "Traditional Okinawan food day video",
+    "summary": "A day of eating only traditional Ryukyuan dishes, like Okinawa soba. Naha's market and old streets are the easiest place to try them.",
+    "note": "I could only read the caption, not the names of the places in the video.",
+    "emoji": "\ud83c\udf5c",
+    "image": null,
+    "by": "Shannon"
+  },
+  "my6oh6hl-d9733dbe@2": {
+    "lane": "15",
+    "title": "Okinawa food video, starting at Yakitori Gou",
+    "summary": "A food roundup that opens at Yakitori Parlor Gou, a lively Okinawa-style yakitori spot in Naha. Good for a dinner on a Naha night.",
+    "note": "The video had no caption, so I only know the first stop.",
+    "emoji": "\ud83c\udf62",
+    "image": null,
+    "by": "Shannon"
+  },
+  "my6ogwuh-df00fd5a@2": {
+    "lane": "11",
+    "title": "Where to stay in Okinawa: 4 areas with hotel picks",
+    "summary": "A photo post comparing four areas to stay on Okinawa's main island, with budget to luxury hotel picks for each. Handy for choosing the Onna and Naha hotels.",
+    "note": "TikTok wanted a sign-in to show the slides, so I couldn't read which areas and hotels it picks.",
+    "emoji": "\ud83c\udfe8",
+    "image": null,
+    "by": "Shannon"
+  },
+  "my6ogncq-dc0ceb9c@2": {
+    "lane": "12",
+    "title": "Okinawa main island highlights video",
+    "summary": "A group trip's roundup of everything they did on Okinawa's main island, from gardens and caf\u00e9s to beaches. A good list of ideas for the Onna days.",
+    "note": "It's a mix of spots. Tell me which ones you liked and I'll give them their own cards.",
+    "emoji": "\ud83c\udf3a",
+    "image": null,
+    "by": "Shannon"
   }
 };
