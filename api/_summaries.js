@@ -49,7 +49,7 @@ export default {
  "i-my6kspzt-fc4620d7-5": "A walk along Seoul's old stone city wall, with views over the rooftops.",
  "i-my6o0hkd-91ec5a1c": "Time in the water to see coral, colorful fish and maybe sea turtles.",
  "i-my6o259a-e3024834": "A TikTok of a day eating only traditional Okinawan dishes, like Okinawa soba.",
- "i-my6o3he9-994c5058": "A cozy little inn and café in Nanjo with a lounge around a sunken hearth.",
+ "i-my6o3he9-994c5058": "A cozy little inn in Nanjo, in Okinawa's quiet south, with a lounge around a sunken hearth.",
  "i-my6ogncq-dc0ceb9c": "A TikTok roundup of one group's favorite spots on Okinawa's main island.",
  "i-my6ogwuh-df00fd5a": "A TikTok photo post on four areas to stay in Okinawa, with hotel picks for each.",
  "i-my6oh6hl-d9733dbe": "A TikTok food tour of Okinawa that starts at Yakitori Parlor Gou in Naha.",

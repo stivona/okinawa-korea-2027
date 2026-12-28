@@ -246,5 +246,21 @@ export default {
     "emoji": "\ud83c\udf3a",
     "image": null,
     "by": "Shannon"
+  },
+  "my6o3he9-994c5058@2": {
+    "lane": "17",
+    "title": "mui, a small inn in Nanjo (stay idea)",
+    "summary": "A cozy little inn in Nanjo, in Okinawa's quiet south, with a lounge around a sunken hearth.",
+    "note": "Shannon means this as a place to stay. It's now a hotel option for the Naha nights (3 nights), about 40 minutes' drive from the Kerama ferry.",
+    "emoji": "\ud83c\udfe1",
+    "by": "Shannon"
+  },
+  "my7r17xz-badd3723": {
+    "change": {
+      "status": "done",
+      "text": "mui is meant as a hotel to stay at",
+      "note": "mui is now one of the hotel choices for the 3 Naha nights, and its card says it's a stay idea."
+    },
+    "by": "Shannon"
   }
 };
