@@ -299,6 +299,15 @@
     return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
   }
 
+  // A hotel's photo from its own page, or a soft placeholder when there isn't one.
+  function hotelPhoto(h) {
+    const src = h.image && safeHref(h.image);
+    if (!src) return el('div', { class: 'stay-photo none', 'aria-hidden': 'true' }, '\u{1F3E8}');
+    const img = el('img', { class: 'stay-photo', src, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer' });
+    img.addEventListener('error', () => img.replaceWith(el('div', { class: 'stay-photo none', 'aria-hidden': 'true' }, '\u{1F3E8}')));
+    return img;
+  }
+
   function hotelLink(h) {
     const href = h.url && safeHref(h.url);
     return href ? el('a', { href, target: '_blank', rel: 'noopener noreferrer nofollow' }, h.name) : h.name;
@@ -325,6 +334,7 @@
           el('span', { class: 'stay-icon', 'aria-hidden': 'true' }, '\u{1F3E8}'),
           el('span', { class: 'stay-label' }, label),
           el('span', { class: 'stay-badge' }, '\u2713 Locked in')),
+        hotelPhoto(chosen),
         el('div', { class: 'stay-name' }, hotelLink(chosen)),
         chosen.locked && !checkOut ? el('button', { type: 'button', class: 'stay-change', onclick: () => lockHotel(base, null) }, 'Change hotel') : null);
     }
@@ -335,12 +345,16 @@
         el('span', { class: 'stay-label' }, label),
         el('span', { class: 'stay-tbd' }, 'Not booked yet')),
       checkOut ? el('p', { class: 'stay-note' }, `Same hotel as the other ${base.name} nights.`) :
-        el('ul', { class: 'stay-list' }, list.map((h, i) => el('li', { class: 'stay-sugg' },
-          el('div', { class: 'stay-sugg-top' },
-            el('span', { class: 'sugg' }, 'Suggestion'),
-            el('button', { type: 'button', class: 'stay-lock', onclick: () => lockHotel(base, i) }, 'Lock in')),
-          el('span', { class: 'stay-name' }, hotelLink(h)),
-          h.note ? el('span', { class: 'stay-note' }, h.note) : null))));
+        el('div', { class: 'stay-swipe' },
+          el('ul', { class: 'stay-list' }, list.map((h, i) => el('li', { class: 'stay-sugg' },
+            hotelPhoto(h),
+            el('div', { class: 'stay-sugg-body' },
+              el('div', { class: 'stay-sugg-top' },
+                el('span', { class: 'sugg' }, `Suggestion ${i + 1} of ${list.length}`),
+                el('button', { type: 'button', class: 'stay-lock', onclick: () => lockHotel(base, i) }, 'Lock in')),
+              el('span', { class: 'stay-name' }, hotelLink(h)),
+              h.note ? el('span', { class: 'stay-note' }, h.note) : null)))),
+          list.length > 1 ? el('p', { class: 'stay-hint' }, 'Swipe sideways to see each one \u2192') : null));
   }
 
   async function lockHotel(base, index) {
