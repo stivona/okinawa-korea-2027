@@ -45,12 +45,42 @@
     } catch { return null; }
   }
 
+  // Who you are is kept three ways, because some phone browsers (in-app browsers,
+  // private tabs) forget local storage between visits: the ?me= part of the address,
+  // a cookie and local storage. Any one of them is enough to skip the picker.
+  let linkName = '';
+
+  function readCookie() {
+    const m = document.cookie.match(/(?:^|;\s*)trip-name=([^;]*)/);
+    try { return m ? decodeURIComponent(m[1]) : ''; } catch { return ''; }
+  }
+
   function myName() {
-    try { return localStorage.getItem('trip-name') || ''; } catch { return ''; }
+    if (linkName) return linkName;
+    let stored = '';
+    try { stored = localStorage.getItem('trip-name') || ''; } catch { /* ignore */ }
+    return stored || readCookie();
+  }
+
+  function codeFor(name) {
+    const person = people().find((p) => p.name === name);
+    return person ? person.code : '';
+  }
+
+  function keepInAddress(name) {
+    const code = codeFor(name);
+    const params = new URLSearchParams(location.search);
+    if (code) params.set('me', code); else params.delete('me');
+    const rest = params.toString();
+    history.replaceState(null, '', location.pathname + (rest ? `?${rest}` : '') + location.hash);
   }
 
   function setName(name) {
-    try { localStorage.setItem('trip-name', String(name).trim()); } catch { /* ignore */ }
+    const clean = String(name).trim();
+    linkName = codeFor(clean) ? clean : '';
+    try { localStorage.setItem('trip-name', clean); } catch { /* ignore */ }
+    try { document.cookie = `trip-name=${encodeURIComponent(clean)}; max-age=34560000; path=/; SameSite=Lax; Secure`; } catch { /* ignore */ }
+    keepInAddress(clean);
     renderWho();
   }
 
@@ -60,14 +90,12 @@
   }
 
   function nameFromLink() {
-    const params = new URLSearchParams(location.search);
-    const code = (params.get('me') || '').toLowerCase();
-    if (!code) return;
-    const person = people().find((p) => p.code === code);
-    if (person) setName(person.name);
-    params.delete('me');
-    const rest = params.toString();
-    history.replaceState(null, '', location.pathname + (rest ? `?${rest}` : '') + location.hash);
+    // A personal link (?me=kate) always wins, and stays in the address so a bookmark or reload keeps it.
+    const code = (new URLSearchParams(location.search).get('me') || '').toLowerCase();
+    const person = code && people().find((p) => p.code === code);
+    if (person) { setName(person.name); return; }
+    const known = myName();
+    if (known) setName(known); // copy a remembered name into the cookie and the address too
   }
 
   function renderWho() {
