@@ -301,5 +301,90 @@ export default {
       "note": "mui is now one of the hotel choices for the 3 Naha nights, and its card says it's a stay idea."
     },
     "by": "Shannon"
+  },
+  "coffee-20261228": {
+    "by": "Claude",
+    "cards": [
+      {
+        "lane": "2",
+        "title": "Morning coffee: Tailor Coffee, Seochon",
+        "summary": "A big roastery caf\u00e9 with hand-drip coffee and fresh bakes, on the stone-wall lane beside Gyeongbokgung Palace.",
+        "note": "Opens 8 am daily, per Visit Seoul. It's on the ground floor, a short walk from the palace.",
+        "emoji": "\u2615",
+        "link": "https://english.visitseoul.net/area/tailorcoffee/ENPoy0arv"
+      },
+      {
+        "lane": "6",
+        "title": "Morning coffee: Coffee Fiel, Sinsa",
+        "summary": "An artsy roastery caf\u00e9 near Sinsa Station with its own seasonal coffees and pastries from an in-house baker.",
+        "note": "Opens 8 am on weekdays and 11 am on weekends, per Visit Seoul. Close to the Gentle Monster store and NEOK.",
+        "emoji": "\u2615",
+        "link": "https://english.visitseoul.net/restaurants/2024-Coffee-Fiel_/46707"
+      },
+      {
+        "lane": "9",
+        "title": "Morning coffee: Terarosa, Gyeongju",
+        "summary": "A huge hanok-style caf\u00e9 at the end of Hwangnidan-gil, looking out over the grassy royal tombs.",
+        "note": "Opens 9 am daily. A family travel guide says it has no high chairs or changing tables, and some door sills are raised.",
+        "emoji": "\u2615",
+        "link": "https://mom-mom.net/en/travel/places/678f69247c2627e93a181598"
+      },
+      {
+        "lane": "10",
+        "title": "Morning coffee: Caf\u00e9 385, Yeongdo",
+        "summary": "A big multi-floor ocean-view caf\u00e9 and bakery on Yeongdo island, on the road to Taejongdae.",
+        "note": "Opens 10 am daily. Visit Busan lists an elevator, step-free access and parking.",
+        "emoji": "\u2615",
+        "link": "https://www.visitbusan.net/index.do?menuCd=DOM_000000302003001000&uc_seq=2099&lang_cd=en"
+      },
+      {
+        "lane": "17",
+        "title": "Morning coffee: Hamabe no Chaya, Nanjo",
+        "summary": "A seaside caf\u00e9 in Nanjo with big windows, a rooftop and tables right on the beach.",
+        "note": "Opens 8 am, with some irregular days off. It's in the same Tamagusuku area of Nanjo as Okinawa World.",
+        "emoji": "\u2615",
+        "link": "https://www.gltjp.com/en/directory/item/18204/"
+      }
+    ]
+  },
+  "plan-2026-12-28-coffee": {
+    "change": {
+      "text": "Start most mornings with a cute coffee shop",
+      "by": "Shannon",
+      "status": "done",
+      "note": "Added a caf\u00e9 as the first stop on Days 2, 6, 9, 10 and 17, and moved Onion to the top of Day 5. Travel, island and early-start mornings are left without one."
+    },
+    "moves": [
+      {
+        "card": "i-coffee-20261228-1",
+        "lane": "2",
+        "position": 1
+      },
+      {
+        "card": "i-my6kspzt-fc4620d7-1",
+        "lane": "5",
+        "position": 1
+      },
+      {
+        "card": "i-coffee-20261228-2",
+        "lane": "6",
+        "position": 1
+      },
+      {
+        "card": "i-coffee-20261228-3",
+        "lane": "9",
+        "position": 1
+      },
+      {
+        "card": "i-coffee-20261228-4",
+        "lane": "10",
+        "position": 1
+      },
+      {
+        "card": "i-coffee-20261228-5",
+        "lane": "17",
+        "position": 1
+      }
+    ]
   }
 };

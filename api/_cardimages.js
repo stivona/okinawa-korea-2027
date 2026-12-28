@@ -2,6 +2,12 @@
 // shown straight from that page's image address, with the page credited on the card's back.
 // Keyed by card id. Bump v to apply a changed picture again.
 export default {
+ "i-coffee-20261228-1": {"image": "https://english.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79726&fileTy=MEDIA&fileNo=1", "source": "Visit Seoul", "page": "https://english.visitseoul.net/area/tailorcoffee/ENPoy0arv", "v": 1},
+ "i-coffee-20261228-2": {"image": "https://english.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=67369&fileTy=MEDIA&fileNo=1", "source": "Visit Seoul", "page": "https://english.visitseoul.net/restaurants/2024-Coffee-Fiel_/46707", "v": 1},
+ "i-coffee-20261228-3": {"image": "https://media.mom-mom.net/1080.webp/m/11c2409e1f784a138ad598c1bc66f7c3.jpg", "source": "mom-mom family travel guide", "page": "https://mom-mom.net/en/travel/places/678f69247c2627e93a181598", "v": 1},
+ "i-coffee-20261228-4": {"image": "https://tong.visitkorea.or.kr/cms/resource/85/2642685_image2_1.jpg", "source": "VISITKOREA", "page": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=175339", "v": 1},
+ "i-coffee-20261228-5": {"image": "https://static.gltjp.com/glt/data/directory/19000/18204/20251106_210007_7abdc212_w1920.webp", "source": "GOOD LUCK TRIP", "page": "https://www.gltjp.com/en/directory/item/18204/", "v": 1},
+ "i-my6kspzt-fc4620d7-1": {"image": "https://english.visitseoul.net/comm/getImage?srvcId=POST&parentSn=20650&fileTy=POSTTHUMB&fileNo=1", "source": "Visit Seoul", "page": "https://english.visitseoul.net/restaurants/Cafe-Onion/ENP020587", "v": 1},
  "i-my7r9sh3-f37458f9-1": {"image": "https://english.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83414&fileTy=MEDIA&fileNo=1", "source": "Visit Seoul", "page": "https://english.visitseoul.net/entertainment/neok-aesthetic/ENPu0f2tx", "v": 1},
  "i-my7r9sh3-f37458f9-2": {"image": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1360487.jpg", "source": "Michelin Guide", "page": "https://guide.michelin.com/en/hotels-stays/onna/halekulani-okinawa-11475", "v": 1},
  "i-my6ou3pa-f3d3aace": {"image": "https://english.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81731&fileTy=MEDIA&fileNo=1", "source": "Visit Seoul", "page": "https://english.visitseoul.net/area/HAUSNOWHERESEOUL/ENP3o3i2c", "v": 1},

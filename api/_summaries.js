@@ -1,6 +1,11 @@
 // One plain sentence for each card, by card id (Shannon, Dec 28: every card gets one).
 // The board copies these onto the cards; a new idea's sentence goes in _processed.js instead.
 export default {
+ "i-coffee-20261228-1": "A big roastery caf\u00e9 with hand-drip coffee and fresh bakes, on the stone-wall lane beside Gyeongbokgung Palace.",
+ "i-coffee-20261228-2": "An artsy roastery caf\u00e9 near Sinsa Station with its own seasonal coffees and pastries from an in-house baker.",
+ "i-coffee-20261228-3": "A huge hanok-style caf\u00e9 at the end of Hwangnidan-gil, looking out over the grassy royal tombs.",
+ "i-coffee-20261228-4": "A big multi-floor ocean-view caf\u00e9 and bakery on Yeongdo island, on the road to Taejongdae.",
+ "i-coffee-20261228-5": "A seaside caf\u00e9 in Nanjo with big windows, a rooftop and tables right on the beach.",
  "i-my7r9sh3-f37458f9-1": "A relaxing Korean head spa with a scalp massage and hair wash at NEOK, a private spa near Sinnonhyeon Station.",
  "i-my7r9sh3-f37458f9-2": "A Japanese-style head spa at the Halekulani Okinawa spa, on the Onna coast where we plan to stay.",
  "p-1-1": "The airport train or a taxi from Incheon Airport into the city and our first hotel.",

@@ -108,3 +108,10 @@ A custom connector lets someone's own Claude read the plan and make changes: too
 
 ## Comment copy (Dec 28)
 Shannon's page comments work on a preview copy, not the live site. The comment copy now has a stable address: https://okinawa-korea-2027-git-comment-copy-shannon-tivonas-projects.vercel.app (it reads the same plan data as the live site). To bring it up to the current code: `git push origin main:comment-copy --force`, then Vercel `create_deployment` with forceNew 1 and `gitSource {type: github, org: stivona, repo: okinawa-korea-2027, ref: comment-copy}` and no target (a push alone builds nothing when the commit is already live). Check /api/health on it.
+
+## Morning coffee rule (Dec 28, from Shannon)
+- Shannon's words: "Pretty much every morning should start with a cute coffee shop", "Unless we are far away from that sort of thing and that is fine."
+- When building or changing a day, put a charming, well-reviewed café near that day's first stop as its first card. It should work with a stroller (ground floor or an elevator, room to sit). Leave it out on travel days, early ferry or class mornings, and remote island or beach days.
+- Title cards "Morning coffee: <name>, <area>". Include opening time and source in the note, and a photo from an official tourism page or the café's own listing.
+- Dec 28 picks: Day 2 Tailor Coffee (Seochon), Day 5 Onion (moved to top), Day 6 Coffee Fiel (Sinsa), Day 9 Terarosa (Gyeongju), Day 10 Café 385 (Yeongdo), Day 17 Hamabe no Chaya (Nanjo). No café yet on Days 3, 4 and 8, because none was found that could be checked as stroller-friendly and open in the morning.
+- To move a card to the top of a day, use a change entry with "moves" (position 1). See "plan-2026-12-28-coffee" in api/_processed.js.
