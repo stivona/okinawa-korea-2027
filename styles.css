@@ -109,7 +109,7 @@ a { color: var(--sea-deep); }
 .day ul { margin: 0 0 10px; padding-left: 18px; }
 .day li { margin: 2px 0; }
 .kids { background: #fff8e6; border-radius: 12px; padding: 8px 12px; font-size: .9rem; color: #6b5413; }
-.kids::before { content: "👧 Kid tip · "; font-weight: 600; }
+.kids::before { content: "👶 Baby tip · "; font-weight: 600; }
 .day-ideas { margin-top: 10px; font-size: .9rem; }
 .day-ideas strong { color: var(--sea-deep); }
 
