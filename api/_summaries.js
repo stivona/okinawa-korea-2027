@@ -1,6 +1,8 @@
 // One plain sentence for each card, by card id (Shannon, Dec 28: every card gets one).
 // The board copies these onto the cards; a new idea's sentence goes in _processed.js instead.
 export default {
+ "i-my7r9sh3-f37458f9-1": "A relaxing Korean head spa with a scalp massage and hair wash at NEOK, a private spa near Sinnonhyeon Station.",
+ "i-my7r9sh3-f37458f9-2": "A Japanese-style head spa at the Halekulani Okinawa spa, on the Onna coast where we plan to stay.",
  "p-1-1": "The airport train or a taxi from Incheon Airport into the city and our first hotel.",
  "p-1-2": "An easy first dinner of Korean barbecue or noodles close to the hotel.",
  "p-2-1": "Seoul's biggest royal palace, best in the morning before the crowds.",

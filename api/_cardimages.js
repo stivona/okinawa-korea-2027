@@ -2,6 +2,8 @@
 // shown straight from that page's image address, with the page credited on the card's back.
 // Keyed by card id. Bump v to apply a changed picture again.
 export default {
+ "i-my7r9sh3-f37458f9-1": {"image": "https://english.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83414&fileTy=MEDIA&fileNo=1", "source": "Visit Seoul", "page": "https://english.visitseoul.net/entertainment/neok-aesthetic/ENPu0f2tx", "v": 1},
+ "i-my7r9sh3-f37458f9-2": {"image": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1360487.jpg", "source": "Michelin Guide", "page": "https://guide.michelin.com/en/hotels-stays/onna/halekulani-okinawa-11475", "v": 1},
  "i-my6ou3pa-f3d3aace": {"image": "https://english.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81731&fileTy=MEDIA&fileNo=1", "source": "Visit Seoul", "page": "https://english.visitseoul.net/area/HAUSNOWHERESEOUL/ENP3o3i2c", "v": 1},
  "i-my6os2x1-c281a225": {"image": "https://english.visitseoul.net/comm/getImage?srvcId=POST&parentSn=20304&fileTy=POSTTHUMB&fileNo=1", "source": "Visit Seoul", "page": "https://english.visitseoul.net/shopping/Gentle-Monster-Sinsa-Flagship-Store/ENP020070", "v": 1},
  "i-my6o3he9-994c5058": {"image": "https://prd-assets.chillnn.com/_img/public/hotel/1763c01d86f192/contents/1763c01e5691fe/1665802488039/1665802488039.jpg", "source": "mui (booking page)", "page": "https://www.chillnn.com/en/1763c01e5691fe", "v": 1},

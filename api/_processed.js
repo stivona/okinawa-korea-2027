@@ -264,6 +264,27 @@ export default {
     "emoji": "\ud83c\udfe1",
     "by": "Shannon"
   },
+  "my7r9sh3-f37458f9": {
+    "by": "Shannon",
+    "cards": [
+      {
+        "lane": "6",
+        "title": "Korean head spa at NEOK in Gangnam",
+        "summary": "A relaxing Korean head spa with a scalp massage and hair wash at NEOK, a private spa near Sinnonhyeon Station.",
+        "note": "Visit Seoul lists a 60-minute head spa for about \u20a9160,000. Sinsa is one stop away, so it pairs with the Gentle Monster store. Not booked.",
+        "emoji": "\ud83d\udc86",
+        "link": "https://english.visitseoul.net/entertainment/neok-aesthetic/ENPu0f2tx"
+      },
+      {
+        "lane": "13",
+        "title": "Japanese head spa at Halekulani Okinawa",
+        "summary": "A Japanese-style head spa at the Halekulani Okinawa spa, on the Onna coast where we plan to stay.",
+        "note": "Its spa menu lists a 60-minute head spa for about \u00a530,700, and a shorter 30-minute one. Not booked.",
+        "emoji": "\ud83d\udc86",
+        "link": "https://www.okinawa.halekulani.com/en/spa/menu/"
+      }
+    ]
+  },
   "my7r17xz-badd3723": {
     "change": {
       "status": "done",
