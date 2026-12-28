@@ -256,6 +256,15 @@ export default {
     "image": null,
     "by": "Shannon"
   },
+  "my6ogncq-dc0ceb9c@4": {
+    "lane": "12",
+    "title": "Okinawa main island highlights video",
+    "summary": "A group trip's roundup of everything they did on Okinawa's main island, from gardens and caf\u00e9s to beaches.",
+    "note": "TikTok only plays this video after a sign-in. The one stop I could confirm is Tsuboya pottery street in Naha.",
+    "emoji": "\ud83c\udf3a",
+    "image": null,
+    "by": "Shannon"
+  },
   "my6o3he9-994c5058@2": {
     "lane": "17",
     "title": "mui, a small inn in Nanjo (stay idea)",
