@@ -117,3 +117,6 @@ Shannon's page comments work on a preview copy, not the live site. The comment c
 - Dec 28 picks: Day 2 Tailor Coffee (Seochon), Day 5 Onion (moved to top), Day 6 Coffee Fiel (Sinsa), Day 9 Terarosa (Gyeongju), Day 10 Café 385 (Yeongdo), Day 17 Hamabe no Chaya (Nanjo). No café yet on Days 3, 4 and 8, because none was found that could be checked as stroller-friendly and open in the morning.
 - To move a card to the top of a day, use a change entry with "moves" (position 1). See "plan-2026-12-28-coffee" in api/_processed.js.
 - Dec 28 later: general coffee cards added first on Days 3, 4, 7, 8, 11, 12, 13, 14, 15, 16. Only Day 1 (arrival) and Day 18 (flight home) have none.
+
+## North saved places (Dec 29)
+Shannon's North places for this trip are in /mnt/project-files/honeymoon/north/. Places that fit a day are cards (entry "north-20261229" in api/_processed.js). The rest go in itinerary.json `bases[].saved` as {name, note, url} and show as "Saved nearby" under each stop. Leave out her Kyoto, Tokyo and Osaka places.
