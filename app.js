@@ -274,7 +274,8 @@
             el('p', { class: 'eyebrow', style: `color:${base.color}` }, base.country),
             el('h3', {}, base.name),
             el('p', { class: 'base-meta' }, el('span', { class: 'nights' }, `${base.nights} nights`), nightLabels[base.id]),
-            hotelSummary(base))),
+            hotelSummary(base)),
+          savedBlock(base)),
         el('div', { class: 'days' }, days.map((day) =>
           el('div', { class: 'card day', style: `--leg-color:${base.color}`, id: `day-${day.day}` },
             el('div', { class: 'day-top' },
@@ -287,6 +288,18 @@
     }));
 
     setupDragging();
+  }
+
+  // Places saved in North that fit near this stop but aren't on a day.
+  function savedBlock(base) {
+    const list = base.saved || [];
+    if (!list.length) return null;
+    return el('div', { class: 'saved' },
+      el('h4', {}, 'Saved nearby'),
+      el('p', { class: 'empty-note' }, (state.plan && state.plan.savedNote) || ''),
+      el('ul', {}, list.map((p) => el('li', {},
+        el('a', { href: p.url, target: '_blank', rel: 'noopener' }, p.name),
+        p.note ? ': ' + p.note : ''))));
   }
 
   // Date and weekday for a day, once a trip start date is set in itinerary.json (tripStart, YYYY-MM-DD).

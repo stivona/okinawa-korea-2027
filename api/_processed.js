@@ -531,5 +531,181 @@ export default {
         "position": 1
       }
     ]
+  },
+  "north-20261229": {
+    "by": "Shannon",
+    "cards": [
+      {
+        "lane": "2",
+        "title": "Morning coffee: Camel Coffee, Seochon",
+        "summary": "A small, well-loved coffee bar on the lane west of Gyeongbokgung Palace, saved by Shannon.",
+        "note": "Opens 8 am daily. Shannon's pick, so it's first, with Tailor Coffee down the street as a backup.",
+        "emoji": "\u2615",
+        "link": "https://north.industries/place/c7283dfa-0d7f-4f4b-98e6-6a1476312639"
+      },
+      {
+        "lane": "2",
+        "title": "Soha Salt Pond salt bread",
+        "summary": "A popular Ikseon-dong bakery caf\u00e9 known for fresh salt bread, saved by Shannon.",
+        "note": "Opens 9 am. It's in the same lanes as the Ikseon-dong must-do.",
+        "emoji": "\ud83e\udd50",
+        "link": "https://north.industries/place/31f61885-f598-435b-baac-05fbcff79314"
+      },
+      {
+        "lane": "2",
+        "title": "Lunch at Ikseon Chwihyang",
+        "summary": "A cozy restaurant in the Ikseon-dong hanok lanes, saved by Shannon.",
+        "note": "Opens at noon daily. Rain Report and Jayeondo salt bread are a few doors away (in Saved nearby).",
+        "emoji": "\ud83c\udf5c",
+        "link": "https://north.industries/place/303d3eea-4abf-458c-ad05-80779eecf26d"
+      },
+      {
+        "lane": "5",
+        "title": "NYU NYU in Seongsu",
+        "summary": "A big, playful accessories and fashion shop in Seongsu, saved by Shannon.",
+        "note": "Open 10 am to 11 pm daily, a short walk from the Seongsu caf\u00e9 streets.",
+        "emoji": "\ud83d\udecd\ufe0f",
+        "link": "https://north.industries/place/42b34897-c0d2-4735-84f0-f450182366c3"
+      },
+      {
+        "lane": "11",
+        "title": "Kibougaoka Beach",
+        "summary": "A small, quiet beach on the Onna coast, saved by Shannon.",
+        "note": "A first sunset and splash after the drive up from Naha.",
+        "emoji": "\ud83c\udfd6\ufe0f",
+        "link": "https://north.industries/place/1a57655c-2d9c-407e-ab56-2c5fa2317627"
+      },
+      {
+        "lane": "11",
+        "title": "Happy More Farmers Market",
+        "summary": "A farmers market in Ginowan with local fruit, vegetables and snacks, saved by Shannon.",
+        "note": "Open 10 am to 6 pm, on the drive from the airport to Onna. Handy for room snacks and baby food.",
+        "emoji": "\ud83e\udd6d",
+        "link": "https://north.industries/place/228a8555-12b7-43f9-9a37-508bae955a57"
+      },
+      {
+        "lane": "11",
+        "title": "Cocoroar caf\u00e9 in Minatogawa",
+        "summary": "A caf\u00e9 in Minatogawa Stateside Town, the old American houses turned into shops in Urasoe, saved by Shannon.",
+        "note": "Open 11 am to 6 pm, closed Wednesdays. A good lunch stop on the drive north.",
+        "emoji": "\u2615",
+        "link": "https://north.industries/place/33e7b54b-0506-41ab-924e-20e8d9bd2091"
+      },
+      {
+        "lane": "12",
+        "title": "Tetsukono Soba",
+        "summary": "An adorable little Okinawa soba shop in Motobu, near the aquarium, saved by Shannon.",
+        "note": "Open 11 am to 4 pm, closed Thursdays. Lunch after the aquarium.",
+        "emoji": "\ud83c\udf5c",
+        "link": "https://north.industries/place/53282608-f915-4225-89a9-5f24c4ac0502"
+      },
+      {
+        "lane": "12",
+        "title": "Ten no Fune caf\u00e9",
+        "summary": "A small French-style caf\u00e9 in the hills of Motobu, saved by Shannon.",
+        "note": "Open 10:30 am to 2:30 pm, closed Mondays and Fridays.",
+        "emoji": "\ud83e\udd57",
+        "link": "https://north.industries/place/6ad9f7f3-70cd-44ed-83fd-74a3f82c0195"
+      },
+      {
+        "lane": "13",
+        "title": "Clay coffee and gallery",
+        "summary": "A calm caf\u00e9 and gallery by Zakimi Castle in Yomitan, saved by Shannon.",
+        "note": "Open 11 am to 5 pm (Sat 9 to 4), closed Thursdays and Sundays. Coffee after the glass class.",
+        "emoji": "\u2615",
+        "link": "https://north.industries/place/ee99ac60-00ad-447a-a2c8-038194e19f1f"
+      },
+      {
+        "lane": "13",
+        "title": "Ryukyu Glass Works Umikaze",
+        "summary": "A Ryukyu glass studio and shop in Yomitan, where anyone can try glassblowing, saved by Shannon.",
+        "note": "Open 9 am to 5 pm. Another glass studio near Sizuku, good for browsing or a second try.",
+        "emoji": "\ud83c\udf76",
+        "link": "https://north.industries/place/8086ba06-eb52-43ad-8050-1550a6e74956"
+      },
+      {
+        "lane": "14",
+        "title": "Lunch at Kaisen Shokudo Kurochan",
+        "summary": "A seafood diner in Nakijin, close to Kouri Island, saved by Shannon.",
+        "note": "Open 11 am to 4 pm, closed Tuesday to Thursday.",
+        "emoji": "\ud83d\udc1f",
+        "link": "https://north.industries/place/f72e0864-c0fd-485a-a7c7-f164b4dcb9a3"
+      },
+      {
+        "lane": "15",
+        "title": "HUU'S COFFEE",
+        "summary": "A popular coffee and brunch spot near Makishi Market in Naha, saved by Shannon.",
+        "note": "Open 8 am to 7 pm daily, a few minutes from Kokusai Street.",
+        "emoji": "\u2615",
+        "link": "https://north.industries/place/806b920f-bcc6-4f45-8447-5718c07d0471"
+      },
+      {
+        "lane": "15",
+        "title": "Dinner at Uomaru",
+        "summary": "A no-frills local sushi spot in Naha's Maejima, saved by Shannon.",
+        "note": "Open for lunch and dinner daily.",
+        "emoji": "\ud83c\udf63",
+        "link": "https://north.industries/place/076397bf-c48a-45fd-ba22-154b10604d5a"
+      },
+      {
+        "lane": "16",
+        "title": "Pork Tamago Onigiri",
+        "summary": "Okinawa's famous pork and egg rice balls, from the shop by Makishi Market, saved by Shannon.",
+        "note": "Opens 7 am, so it works before the ferry. Shannon notes there's often a line.",
+        "emoji": "\ud83c\udf59",
+        "link": "https://north.industries/place/9ac1d094-b152-4ef3-bcb2-c9fdf7766309"
+      },
+      {
+        "lane": "17",
+        "title": "Dinner at Densuke Shoten",
+        "summary": "A casual izakaya in Naha's Sakaemachi market area, saved by Shannon.",
+        "note": "Opens 4 pm daily, after the Senagajima sunset.",
+        "emoji": "\ud83c\udf62",
+        "link": "https://north.industries/place/9cf4e1b6-d420-4c02-9b23-3688a1d82c68"
+      },
+      {
+        "lane": "18",
+        "title": "Breakfast at OKI ZEN",
+        "summary": "A highly rated breakfast caf\u00e9 near Kokusai Street, saved by Shannon.",
+        "note": "Opens 7 am daily, for a last breakfast before the flight.",
+        "emoji": "\ud83c\udf73",
+        "link": "https://north.industries/place/748e9039-2edb-4754-9bc8-6d3b8a47bf51"
+      },
+      {
+        "lane": "18",
+        "title": "Takahara Coffee Roastery",
+        "summary": "A small Naha roastery for coffee and beans to take home, saved by Shannon.",
+        "note": "Opens 9 am (1:30 pm on Thursdays).",
+        "emoji": "\u2615",
+        "link": "https://north.industries/place/68b9e2c4-4e79-4a65-b90b-ce0ba1947a5b"
+      }
+    ]
+  },
+  "plan-2026-12-29-north": {
+    "change": {
+      "text": "Add Shannon's saved places from North",
+      "by": "Shannon",
+      "status": "done",
+      "note": "18 of her 35 Seoul and Okinawa places are on days now. The rest are in Saved nearby under each stop."
+    },
+    "moves": [
+      {"card": "i-north-20261229-13", "lane": "15", "position": 1},
+      {"card": "i-north-20261229-18", "lane": "18", "position": 2},
+      {
+        "card": "i-north-20261229-1",
+        "lane": "2",
+        "position": 1
+      },
+      {
+        "card": "i-north-20261229-17",
+        "lane": "18",
+        "position": 1
+      },
+      {
+        "card": "i-north-20261229-15",
+        "lane": "16",
+        "position": 1
+      }
+    ]
   }
 };
