@@ -143,7 +143,7 @@ function applyProcessed(board) {
       item.status = CHANGE_STATUS.includes(p.change.status) ? p.change.status : 'done';
       item.note = clean(p.change.note, 300);
       item.doneAt = new Date().toISOString();
-      for (const m of Array.isArray(p.moves) ? p.moves.slice(0, 40) : []) {
+      for (const m of Array.isArray(p.moves) ? p.moves.slice(0, 200) : []) {
         moveCard(board, { cardId: String(m.card || ''), toLane: String(m.lane || ''), toIndex: Number.isInteger(m.position) ? m.position - 1 : null, who: 'Claude' });
       }
       if (board.cards[mainId]) { removeCard(board, mainId); delete board.cards[mainId]; }

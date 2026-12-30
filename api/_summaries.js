@@ -115,5 +115,11 @@ export default {
   "i-my9l4s2e-6a8dc67c": "A boat ride up a jungle river lined with mangroves on Iriomote, a ferry ride from Ishigaki.",
   "i-my9l4rpu-283615f6": "A tiny island of red-tiled houses and white sand lanes, a short ferry from Ishigaki.",
   "i-my9l4v3h-f451a37d": "A pearl diving experience in Mie with the traditional ama divers, where you may keep a pearl.",
-  "i-my9l4us1-cf84ee46": "A quiet traditional tea ceremony in Kyoto to end the trip."
+  "i-my9l4us1-cf84ee46": "A quiet traditional tea ceremony in Kyoto to end the trip.",
+  "i-rework-20261230-1": "A coffee at Naha Airport after dropping off the rental car, before the short hop to Ishigaki.",
+  "i-rework-20261230-2": "About an hour's drive from Onna to Naha Airport, then a short flight to Ishigaki, about an hour.",
+  "i-rework-20261230-3": "Cafés in Ishigaki town, a short walk from the island ferry terminal, for coffee before the boat to Taketomi.",
+  "i-rework-20261230-4": "A quick coffee near the island ferry terminal before the boat to Iriomote.",
+  "i-rework-20261230-5": "The short flight from Ishigaki back to Naha, then a taxi or monorail into the city.",
+  "i-rework-20261230-6": "A cup of bukubuku tea, Okinawa's traditional frothed tea, at a Naha tea house, in place of the Kyoto tea ceremony."
 };
