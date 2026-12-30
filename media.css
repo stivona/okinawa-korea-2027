@@ -26,3 +26,5 @@
 .m-open { font-size: .88rem; color: var(--sea-deep, #0f6b5f); font-weight: 600; }
 .m-credit { margin: 8px 0 0; font-size: .75rem; color: var(--muted, #6b6b6b); }
 .m-actions .btn { font-size: .85rem; padding: 7px 14px; text-decoration: none; }
+
+.m-frame.video.tiktok { aspect-ratio: 9 / 16; max-height: 82vh; }

@@ -74,10 +74,28 @@
     return href && item.video ? el('a', { href: href.toString(), target: '_blank', rel: 'noopener noreferrer', class: 'm-link' }, frame) : frame;
   }
 
+  // TikTok posts: ask the site's own lookup for the video id, then swap the tile for TikTok's player.
+  async function upgradeTikTok(item, node) {
+    try {
+      const r = await fetch(`/api/tiktok?url=${encodeURIComponent(item.link)}`);
+      const t = await r.json();
+      const frame = node.querySelector('.m-frame');
+      if (!frame) return;
+      if (t.id && t.kind !== 'photo') {
+        const player = el('div', { class: 'm-frame video tiktok' },
+          el('iframe', { src: `https://www.tiktok.com/player/v1/${encodeURIComponent(t.id)}?description=0&music_info=0&rel=0`, title: item.title, loading: 'lazy', allow: 'encrypted-media; fullscreen; picture-in-picture', allowfullscreen: '' }));
+        (frame.closest('.m-link') || frame).replaceWith(player);
+      } else if (t.thumbnail && !item.image) {
+        const img = frame.querySelector('.m-tile');
+        if (img) img.replaceWith(el('img', { src: t.thumbnail, alt: item.title, loading: 'lazy', referrerpolicy: 'no-referrer' }));
+      }
+    } catch { /* keep the tile */ }
+  }
+
   function card(item) {
     const where = item.lane === 'inbox' ? 'Waiting for a day' : item.type === 'hotel' ? item.dayTitle : `Day ${item.lane} \u00b7 ${item.dayTitle || ''}`;
     const href = item.link && safe(item.link);
-    return el('article', { class: `m-item ${item.type}` },
+    const node = el('article', { class: `m-item ${item.type}` },
       media(item),
       el('div', { class: 'm-body' },
         el('p', { class: 'm-where' }, where),
@@ -88,6 +106,8 @@
           href ? el('a', { class: 'm-open', href: href.toString(), target: '_blank', rel: 'noopener noreferrer' }, 'Open link \u2197') : null),
         item.credit && item.credit.author ? el('p', { class: 'm-credit' }, `Photo: ${item.credit.author}`) : null,
         item.by ? el('p', { class: 'm-credit' }, `Idea from ${item.by}`) : null));
+    if (item.video && item.video.kind === 'tiktok') upgradeTikTok(item, node);
+    return node;
   }
 
   function render() {
