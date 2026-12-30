@@ -103,5 +103,17 @@ export default {
  "i-my6ogwuh-df00fd5a": "A TikTok photo post on four areas to stay in Okinawa, with hotel picks for each.",
  "i-my6oh6hl-d9733dbe": "A TikTok food tour of Okinawa that starts at Yakitori Parlor Gou in Naha.",
  "i-my6ohfu6-ed3c7c38": "A TikTok of a Seoul day with a massage, Gwangjang Market and shopping in Dongdaemun and Myeongdong.",
- "i-my6ou3pa-f3d3aace": "A multi-floor Gentle Monster eyewear store in Seongsu that feels like an art show."
+ "i-my6ou3pa-f3d3aace": "A multi-floor Gentle Monster eyewear store in Seongsu that feels like an art show.",
+  "i-my9l4rcf-d66ff0cc": "A short workshop where you pick an oyster, open it yourself and keep the pearl inside, Austin's wish for the trip.",
+  "i-my9l4u3b-8e88c0a7": "Renting traditional Korean hanbok for couple photos around Gyeongbokgung Palace.",
+  "i-my9l4uhd-8d7b149b": "A Seoul class where you make your own Korean mother-of-pearl lacquer piece to take home.",
+  "i-my9l4tt0-8baa7506": "A village of pottery kilns and craft studios in Yomitan, close to the glass class.",
+  "i-my9l4tfk-524be651": "A hands-on class where you stencil your own piece of bingata, Okinawa's bright traditional dyed fabric.",
+  "i-my9l4t3n-36e7430e": "Dinner at a small Okinawan restaurant with live folk songs on the sanshin, a three-string banjo.",
+  "i-my9l4sqv-571b5e13": "A boat trip from Ishigaki to a sandbar that only shows up at low tide, with snorkeling.",
+  "i-my9l4sdo-7b1c5210": "A night of stargazing on Ishigaki, one of the few places in Japan where the Southern Cross can be seen.",
+  "i-my9l4s2e-6a8dc67c": "A boat ride up a jungle river lined with mangroves on Iriomote, a ferry ride from Ishigaki.",
+  "i-my9l4rpu-283615f6": "A tiny island of red-tiled houses and white sand lanes, a short ferry from Ishigaki.",
+  "i-my9l4v3h-f451a37d": "A pearl diving experience in Mie with the traditional ama divers, where you may keep a pearl.",
+  "i-my9l4us1-cf84ee46": "A quiet traditional tea ceremony in Kyoto to end the trip."
 };
