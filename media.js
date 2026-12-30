@@ -31,25 +31,22 @@
     return null;
   }
 
-  // One feed in day order: each day's photos and videos, with a stop's hotel photos after its last day.
+  // One feed in day order: photos of the places on the plan and the social media posts people shared.
   function collect(plan, board) {
     const out = [];
     const dayTitle = {};
     for (const d of plan.days) dayTitle[String(d.day)] = d.title;
-    const firstDay = {};
-    for (const b of plan.bases) { const ds = plan.days.filter((d) => d.base === b.id); if (ds.length) firstDay[String(ds[ds.length - 1].day)] = b; }
     const lanes = Object.keys(board.lanes || {}).filter((l) => l !== 'inbox').sort((a, b) => a - b).concat(['inbox']);
     for (const lane of lanes) {
       for (const id of board.lanes[lane] || []) {
         const c = board.cards[id];
         if (!c) continue;
         const video = c.link ? videoOf(c.link) : null;
-        if (!c.image && !video) continue;
+        // Only photos of the places themselves and social media posts: a card whose link goes to a
+        // restaurant, shop, hotel, map or booking page stays on the plan but not in this feed.
+        if (!video && (!c.image || c.link)) continue;
+        if (!video && /\b(caf[e\u00e9]|coffee|restaurant|lunch|dinner|breakfast)\b/i.test(c.title || '')) continue;
         out.push({ title: c.title, summary: c.summary, image: c.image, link: c.link, video, credit: c.credit, emoji: c.emoji, lane, where: lane === 'inbox' ? 'Waiting for a day' : `Day ${lane} \u00b7 ${dayTitle[lane] || ''}`, by: c.source === 'idea' ? c.by : null });
-      }
-      const base = firstDay[lane];
-      if (base) for (const h of (base.hotel && base.hotel.suggestions) || []) {
-        if (h.image) out.push({ title: h.name, summary: h.note, image: h.image, link: h.url, lane, where: `Hotel idea \u00b7 ${base.name}` });
       }
     }
     return out;
