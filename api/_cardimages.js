@@ -2,6 +2,15 @@
 // shown straight from that page's image address, with the page credited on the card's back.
 // Keyed by card id. Bump v to apply a changed picture again.
 export default {
+ "i-split-20261230-1": {"image": "https://tong.visitkorea.or.kr/cms/resource_etc/66/3578166_image2_1.jpg", "source": "VISITKOREA", "page": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=139771", "v": 1},
+ "i-split-20261230-2": {"image": "https://tong.visitkorea.or.kr/cms/resource/28/3095328_image2_1.jpg", "source": "VISITKOREA", "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=111173&menuSn=351", "v": 1},
+ "i-split-20261230-3": {"image": "https://visitokinawajapan.com/wp-content/uploads/2026/08/moon-beach_img1-1024x665.webp", "source": "Visit Okinawa Japan", "page": "https://visitokinawajapan.com/discover/beach-information/moon-beach/", "v": 1},
+ "i-split-20261230-4": {"image": "https://visitokinawajapan.com/wp-content/uploads/2024/02/de989_kv_onna-coast-cape-manzamo-1-1024x683.webp", "source": "Visit Okinawa Japan", "page": "https://visitokinawajapan.com/destinations/okinawa-main-island/northern-okinawa-main-island/onna-coast/", "v": 1},
+ "i-split-20261230-5": {"image": "https://tong.visitkorea.or.kr/cms/resource/96/3548996_image2_1.jpg", "source": "VISITKOREA", "page": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88011", "v": 1},
+ "i-split-20261230-6": {"image": "https://tong.visitkorea.or.kr/cms/resource/00/3111400_image2_1.JPG", "source": "VISITKOREA", "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=99925", "v": 1},
+ "i-split-20261230-7": {"image": "https://tong.visitkorea.or.kr/cms/resource/69/2933269_image2_1.JPG", "source": "VISITKOREA", "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=14663", "v": 1},
+ "i-split-20261230-8": {"image": "https://english.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=72516&fileTy=MEDIA&fileNo=2", "source": "Visit Seoul", "page": "https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160", "v": 1},
+ "i-coffee2-20261228-8": {"image": "https://static.gltjp.com/glt/data/directory/18000/17460/20250830_134845_2a5aae31_w1920.webp", "source": "GOOD LUCK TRIP", "page": "https://www.gltjp.com/en/directory/item/17460/", "v": 1},
  "i-northblocks-20261230-2": {"image": "https://happymore.jp/wp02/wp-content/themes/happymore/images/slide01.jpg.webp", "source": "Happy More Farmers Market (official site)", "page": "https://happymore.jp/", "v": 1},
  "i-northblocks-20261230-4": {"image": "https://static.wixstatic.com/media/734ce7_d598b59deae940a19db7edc6e3849375~mv2.jpeg/v1/fill/w_1220,h_813,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/734ce7_d598b59deae940a19db7edc6e3849375~mv2.jpeg", "source": "Clay (official site)", "page": "https://www.claycoffeeandgallery.com/", "v": 1},
  "i-north-20261229-6": {"image": "https://happymore.jp/wp02/wp-content/themes/happymore/images/slide01.jpg.webp", "source": "Happy More Farmers Market (official site)", "page": "https://happymore.jp/", "v": 1},

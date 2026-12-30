@@ -763,5 +763,72 @@ export default {
   },
   "north-fold-20261230": {"remove": ["i-north-20261229-2", "i-north-20261229-3", "i-north-20261229-5", "i-north-20261229-6", "i-north-20261229-7", "i-north-20261229-8", "i-north-20261229-9", "i-north-20261229-10", "i-north-20261229-11", "i-north-20261229-14"]},
   "plan-2026-12-30-north-blocks": {"change": {"text": "Show Shannon's North places as neighborhood blocks", "by": "Shannon", "status": "done", "note": "Loose stretches now name a few saved places and link to North, instead of a card for every stop."}, "moves": [{"card": "i-northblocks-20261230-5", "lane": "15", "position": 3}]},
-  "plan-2026-12-30-day15-order": {"change": {"text": "Order Day 15 by the drive from Onna to Naha", "by": "Claude", "status": "done", "note": "Awase comes first on the way down, then Shuri, then HUU'S near Makishi Market."}, "moves": [{"card": "i-northblocks-20261230-5", "lane": "15", "position": 1}, {"card": "i-north-20261229-13", "lane": "15", "position": 5}]}
+  "plan-2026-12-30-day15-order": {"change": {"text": "Order Day 15 by the drive from Onna to Naha", "by": "Claude", "status": "done", "note": "Awase comes first on the way down, then Shuri, then HUU'S near Makishi Market."}, "moves": [{"card": "i-northblocks-20261230-5", "lane": "15", "position": 1}, {"card": "i-north-20261229-13", "lane": "15", "position": 5}]},
+  "split-remove-20261230": {"remove": ["p-6-2", "p-12-2", "i-my6l2ced-72d76e3e", "i-my6kspzt-fc4620d7-2"]},
+  "split-20261230": {
+    "cards": [
+      {
+        "lane": "6",
+        "title": "DMZ tour",
+        "summary": "A guided day tour to the border between North and South Korea, with lookouts and the old tunnels.",
+        "by": "Claude",
+        "emoji": "\ud83e\ude96"
+      },
+      {
+        "lane": "6",
+        "title": "Everland theme park",
+        "summary": "Korea's biggest theme park, about an hour south of Seoul, with rides, a zoo and big seasonal gardens.",
+        "by": "Claude",
+        "emoji": "\ud83c\udfa2"
+      },
+      {
+        "lane": "13",
+        "title": "Onna beaches",
+        "summary": "Calm resort beaches along the Onna coast, like Moon Beach and Tiger Beach.",
+        "by": "Claude",
+        "emoji": "\ud83c\udfd6\ufe0f"
+      },
+      {
+        "lane": "13",
+        "title": "Manzamo cliff",
+        "summary": "A grassy cliff over the sea, shaped like an elephant's trunk.",
+        "by": "Claude",
+        "emoji": "\ud83d\udc18"
+      },
+      {
+        "lane": "4",
+        "title": "Myeongdong night market",
+        "summary": "Evening street-food stalls along the Myeongdong shopping streets.",
+        "by": "Devon",
+        "emoji": "\ud83c\udf62",
+        "link": "https://www.google.com/maps/search/?api=1&query=Myeongdong+Night+Market",
+        "must": true
+      },
+      {
+        "lane": "4",
+        "title": "Myeongdong Kyoja",
+        "summary": "A long-loved Myeongdong spot for knife-cut noodles and dumplings, listed in the Michelin Guide.",
+        "by": "Devon",
+        "emoji": "\ud83e\udd5f",
+        "must": true,
+        "note": "Open 10:30 am to 9 pm daily."
+      },
+      {
+        "lane": "6",
+        "title": "Hongdae",
+        "summary": "A young, lively neighborhood with street performers, indie shops and caf\u00e9s.",
+        "by": "Devon",
+        "emoji": "\ud83c\udfb8"
+      },
+      {
+        "lane": "6",
+        "title": "Gyeongui Line Forest Park",
+        "summary": "A long, leafy park built on an old rail line, right next to Hongdae.",
+        "by": "Devon",
+        "emoji": "\ud83c\udf33"
+      }
+    ]
+  },
+  "plan-2026-12-30-split": {"change": {"text": "One event per card", "by": "Shannon", "status": "done", "note": "DMZ and Everland, Onna beaches and Manzamo, Myeongdong market and Kyoja, Hongdae and the forest park are now separate cards."}, "moves": [{"card": "i-split-20261230-5", "lane": "4", "position": 5}, {"card": "i-split-20261230-6", "lane": "4", "position": 6}, {"card": "i-split-20261230-1", "lane": "6", "position": 3}, {"card": "i-split-20261230-2", "lane": "6", "position": 4}, {"card": "i-split-20261230-7", "lane": "6", "position": 5}, {"card": "i-split-20261230-8", "lane": "6", "position": 6}, {"card": "i-split-20261230-3", "lane": "13", "position": 3}, {"card": "i-split-20261230-4", "lane": "13", "position": 4}]},
+  "notes-20261230": {"notes": {"i-my6d1g81-b1c8e968": "", "i-north-20261229-1": "Opens 8 am daily.", "i-coffee-20261228-1": "Opens 8 am daily.", "i-my6kzrks-6c87e8f4": "", "i-coffee2-20261228-1": "Oh, Linzi there is known for egg sandwiches.", "i-my6l61vw-b42b527c": "", "i-coffee2-20261228-2": "Opens 11 am.", "i-my6ohfu6-ed3c7c38": "", "i-my6ou3pa-f3d3aace": "Open daily 11 am to 9 pm.", "i-north-20261229-4": "Open 10 am to 11 pm daily.", "i-coffee-20261228-2": "Opens 8 am on weekdays and 11 am on weekends.", "i-my6os2x1-c281a225": "", "i-my7r9sh3-f37458f9-1": "About \u20a9160,000 for 60 minutes. Not booked.", "i-coffee2-20261228-3": "", "i-coffee2-20261228-4": "", "i-coffee-20261228-3": "Opens 9 am. No high chairs or changing tables.", "i-coffee-20261228-4": "Opens 10 am. Elevator and step-free access.", "i-coffee2-20261228-5": "", "i-my6ogwuh-df00fd5a": "", "i-coffee2-20261228-6": "", "i-coffee2-20261228-7": "Sizuku's morning class starts at 9:30, so keep this one quick.", "i-my7r9sh3-f37458f9-2": "About \u00a530,700 for 60 minutes, or a 30-minute option. Not booked.", "i-coffee2-20261228-8": "CAFE fukurubi has ocean views near Heart Rock, from noon.", "i-north-20261229-13": "Open 8 am to 7 pm daily.", "i-coffee2-20261228-9": "Coffee Potohoto in Sakaemachi Market is a well-known local roaster.", "i-my6o259a-e3024834": "", "i-my6oh6hl-d9733dbe": "", "i-north-20261229-15": "Opens 7 am. There's often a line.", "i-coffee2-20261228-10": "", "i-my6culjk-8717ae00": "Needs a flight to Ishigaki, so only if we add nights there.", "i-my6dc97j-7c644a44": "Needs nights on Ishigaki or Iriomote.", "i-my6o0hkd-91ec5a1c": "A dive needs a booking with a local dive shop.", "i-coffee-20261228-5": "Opens 8 am, with some irregular days off.", "i-my6o3he9-994c5058": "About 40 minutes' drive south of Naha.", "i-north-20261229-16": "Opens 4 pm daily.", "i-north-20261229-17": "Opens 7 am daily.", "i-my6l7yf8-ef43301d": "", "i-my6kspzt-fc4620d7-4": "", "i-my6kspzt-fc4620d7-5": ""}}
 };

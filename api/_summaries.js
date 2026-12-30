@@ -1,6 +1,14 @@
 // One plain sentence for each card, by card id (Shannon, Dec 28: every card gets one).
 // The board copies these onto the cards; a new idea's sentence goes in _processed.js instead.
 export default {
+ "i-split-20261230-1": "A guided day tour to the border between North and South Korea, with lookouts and the old tunnels.",
+ "i-split-20261230-2": "Korea's biggest theme park, about an hour south of Seoul, with rides, a zoo and big seasonal gardens.",
+ "i-split-20261230-3": "Calm resort beaches along the Onna coast, like Moon Beach and Tiger Beach.",
+ "i-split-20261230-4": "A grassy cliff over the sea, shaped like an elephant's trunk.",
+ "i-split-20261230-5": "Evening street-food stalls along the Myeongdong shopping streets.",
+ "i-split-20261230-6": "A long-loved Myeongdong spot for knife-cut noodles and dumplings, listed in the Michelin Guide.",
+ "i-split-20261230-7": "A young, lively neighborhood with street performers, indie shops and caf\u00e9s.",
+ "i-split-20261230-8": "A long, leafy park built on an old rail line, right next to Hongdae.",
  "i-northblocks-20261230-1": "A loose wander through the Ikseon-dong hanok lanes, stopping at whichever of Shannon's saved spots look good.",
  "i-northblocks-20261230-2": "Easy stops on the way north from the airport, ending at the beach near the hotel.",
  "i-northblocks-20261230-3": "Two of Shannon's saved lunch spots near the aquarium; pick one.",

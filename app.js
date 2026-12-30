@@ -183,8 +183,7 @@
       el('div', { class: 'back-foot' },
         mustSwitch(card),
         href ? el('a', { class: 'back-link', href, target: '_blank', rel: 'noopener noreferrer nofollow' }, 'Open link \u2197') : null,
-        el('span', { class: 'flip-hint' }, 'Tap to flip back')),
-      card.credit ? photoCredit(card.credit) : null);
+        el('button', { type: 'button', class: 'act-remove', onclick: (e) => { e.stopPropagation(); removeCard(card); } }, 'Remove')));
     li.append(el('div', { class: 'act-inner' }, front, back));
     li.addEventListener('click', (e) => {
       if (e.target.closest('a, button, .must-switch')) return;
@@ -196,12 +195,6 @@
       flip(card.id, li);
     });
     return li;
-  }
-
-  function photoCredit(credit) {
-    const page = credit.page && safeHref(credit.page);
-    const text = `Photo: ${credit.author || 'unknown'}${credit.license ? `, ${credit.license}` : ''}`;
-    return el('p', { class: 'credit' }, page ? el('a', { href: page, target: '_blank', rel: 'noopener noreferrer nofollow' }, text) : text);
   }
 
   function mustSwitch(card) {
@@ -274,8 +267,7 @@
             el('p', { class: 'eyebrow', style: `color:${base.color}` }, base.country),
             el('h3', {}, base.name),
             el('p', { class: 'base-meta' }, el('span', { class: 'nights' }, `${base.nights} nights`), nightLabels[base.id]),
-            hotelSummary(base)),
-          savedBlock(base)),
+            hotelSummary(base))),
         el('div', { class: 'days' }, days.map((day) =>
           el('div', { class: 'card day', style: `--leg-color:${base.color}`, id: `day-${day.day}` },
             el('div', { class: 'day-top' },
@@ -284,7 +276,8 @@
             el('h3', {}, day.title),
             laneList(String(day.day)),
             day.kids ? el('p', { class: 'kids' }, day.kids) : null,
-            stayRow(base, day.day, day.day === plan.days.length)))));
+            stayRow(base, day.day, day.day === plan.days.length)))),
+        savedBlock(base));
     }));
 
     setupDragging();
@@ -294,12 +287,16 @@
   function savedBlock(base) {
     const list = base.saved || [];
     if (!list.length) return null;
-    return el('div', { class: 'saved' },
-      el('h4', {}, 'Saved nearby'),
-      el('p', { class: 'empty-note' }, (state.plan && state.plan.savedNote) || ''),
-      el('ul', {}, list.map((p) => el('li', {},
-        el('a', { href: p.url, target: '_blank', rel: 'noopener' }, p.name),
-        p.note ? ': ' + p.note : ''))));
+    return el('div', { class: 'saved-gallery' },
+      el('h4', {}, `Saved nearby in ${base.name}`),
+      el('ul', { class: 'saved-list' }, list.map((p) => el('li', { class: 'saved-card' },
+        el('a', { href: p.url, target: '_blank', rel: 'noopener noreferrer' },
+          p.image ? el('img', { class: 'saved-pic', src: p.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer', onerror: (e) => { e.target.replaceWith(el('div', { class: 'saved-pic none' }, p.emoji || '\u{1F4CD}')); } })
+            : el('div', { class: 'saved-pic none' }, p.emoji || '\u{1F4CD}'),
+          el('div', { class: 'saved-body' },
+            el('span', { class: 'saved-name' }, p.name),
+            p.note ? el('span', { class: 'saved-note' }, p.note) : null,
+            el('span', { class: 'saved-open' }, 'Open in North \u2197')))))));
   }
 
   // Date and weekday for a day, once a trip start date is set in itinerary.json (tripStart, YYYY-MM-DD).
@@ -416,7 +413,7 @@
               el('button', { type: 'button', class: 'stay-lock', onclick: () => lockHotel(base, i, day) }, 'Lock in')),
             el('span', { class: 'stay-name' }, hotelLink(h)),
             h.note ? el('span', { class: 'stay-note' }, h.note) : null)))),
-        list.length > 1 ? el('p', { class: 'stay-hint' }, 'Swipe sideways to see each one \u2192') : null),
+        null),
       day ? el('button', { type: 'button', class: 'stay-change', onclick: () => { openNights.delete(day); renderPlan(); } }, 'Keep same as last night') : null);
   }
 
@@ -520,6 +517,18 @@
     try {
       state.board = await boardRequest({ action: 'undo' });
       toast('Put back the last change');
+    } catch (err) {
+      toast(err.message, true);
+    }
+    renderPlan();
+    renderIdeas();
+  }
+
+  async function removeCard(card) {
+    if (!window.confirm(`Remove \u201c${card.title}\u201d from the trip plan? Everyone will see it, and Undo puts it back.`)) return;
+    try {
+      state.board = await boardRequest({ action: 'remove', cardId: card.id });
+      toast(`Removed \u201c${card.title}\u201d`);
     } catch (err) {
       toast(err.message, true);
     }
@@ -772,6 +781,8 @@
     box.className = `notes-icon ${kind}`;
     box.title = detail ? `${label}. ${detail}` : label;
     box.setAttribute('aria-label', box.title);
+    const word = document.getElementById('notes-status-word');
+    if (word) word.textContent = label;
   }
 
   function showNotes(n, keepText) {

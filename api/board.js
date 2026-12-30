@@ -1,5 +1,5 @@
 import { json, clean } from './_lib.js';
-import { withBoard, publicBoard, moveCard, undo, setMust, setHotel } from './_board.js';
+import { withBoard, publicBoard, moveCard, undo, setMust, setHotel, removeFromPlan } from './_board.js';
 
 export async function GET() {
   try {
@@ -26,6 +26,8 @@ export async function POST(request) {
       result = await withBoard((b) => setMust(b, { cardId: String(body.cardId || ''), value: body.value, who }));
     } else if (body.action === 'hotel') {
       result = await withBoard((b) => setHotel(b, { base: String(body.base || ''), index: body.index === null ? null : body.index, night: body.night, who }));
+    } else if (body.action === 'remove') {
+      result = await withBoard((b) => removeFromPlan(b, { cardId: String(body.cardId || ''), who }));
     } else if (body.action === 'undo') {
       result = await withBoard((b) => undo(b, { who }));
     } else {

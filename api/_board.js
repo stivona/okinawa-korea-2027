@@ -122,7 +122,14 @@ function applyProcessed(board) {
     if (board.applied.includes(entryKey)) continue;
     const ideaId = entryKey.split('@')[0];
     const mainId = `i-${ideaId}`;
-    if (Array.isArray(p.remove)) {
+    if (p.notes && typeof p.notes === 'object') {
+      // New wording for card notes; an empty one takes the note off.
+      for (const [id, text] of Object.entries(p.notes)) {
+        if (!board.cards[id]) continue;
+        const t = clean(text, 160);
+        if (t) board.cards[id].note = t; else delete board.cards[id].note;
+      }
+    } else if (Array.isArray(p.remove)) {
       // Cards folded into something else leave the board.
       for (const id of p.remove.slice(0, 40)) {
         if (typeof id !== 'string' || !board.cards[id]) continue;
@@ -273,6 +280,18 @@ export function setHotel(board, { base, index, who, night }) {
     ? (key === String(base) ? `${name} took the locked-in hotel off ${info.name}` : `${name} set ${where} back to the same hotel as the night before`)
     : `${name} locked in ${names[want]} for ${where}`;
   remember(board, name, text, before);
+  return { changed: true };
+}
+
+// Takes a card off the plan. It stays in the board's records, so Undo puts it back where it was.
+export function removeFromPlan(board, { cardId, who }) {
+  const card = board.cards[cardId];
+  const lane = findLane(board, cardId);
+  if (!card || !lane) return { error: 'That card was not found. Refresh the page.' };
+  const before = snapshot(board);
+  removeCard(board, cardId);
+  const name = clean(who, 40) || 'Someone';
+  remember(board, name, `${name} removed \u201c${card.title}\u201d from the plan`, before);
   return { changed: true };
 }
 
