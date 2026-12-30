@@ -122,7 +122,14 @@ function applyProcessed(board) {
     if (board.applied.includes(entryKey)) continue;
     const ideaId = entryKey.split('@')[0];
     const mainId = `i-${ideaId}`;
-    if (p.change) {
+    if (Array.isArray(p.remove)) {
+      // Cards folded into something else leave the board.
+      for (const id of p.remove.slice(0, 40)) {
+        if (typeof id !== 'string' || !board.cards[id]) continue;
+        removeCard(board, id);
+        delete board.cards[id];
+      }
+    } else if (p.change) {
       // A change to the plan: record its outcome, and make any card moves it calls for (logged, so Undo works).
       const item = changeItem(board, ideaId, p.change);
       if (p.change.text) item.text = clean(p.change.text, 600);

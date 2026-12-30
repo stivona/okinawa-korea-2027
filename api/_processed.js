@@ -707,5 +707,60 @@ export default {
         "position": 1
       }
     ]
-  }
+  },
+  "northblocks-20261230": {
+    "by": "Shannon",
+    "cards": [
+      {
+        "lane": "2",
+        "title": "Afternoon in Ikseon-dong",
+        "summary": "A loose wander through the Ikseon-dong hanok lanes, stopping at whichever of Shannon's saved spots look good.",
+        "note": "Saved in North: Soha Salt Pond and Jayeondo for salt bread, Rain Report caf\u00e9, Ikseon Chwihyang for lunch.",
+        "emoji": "\ud83e\udd50",
+        "link": "https://north.industries/place/303d3eea-4abf-458c-ad05-80779eecf26d"
+      },
+      {
+        "lane": "11",
+        "title": "On the drive up to Onna",
+        "summary": "Easy stops on the way north from the airport, ending at the beach near the hotel.",
+        "note": "Saved in North: Cocoroar in Minatogawa Stateside Town, Happy More Farmers Market, then sunset at Kibougaoka Beach.",
+        "emoji": "\ud83d\ude97",
+        "link": "https://www.north.industries/list/e954126c-0f40-4370-87ef-c34746f61828"
+      },
+      {
+        "lane": "12",
+        "title": "Lunch around Motobu",
+        "summary": "Two of Shannon's saved lunch spots near the aquarium; pick one.",
+        "note": "Saved in North: Tetsukono Soba (closed Thursdays) or Ten no Fune caf\u00e9 (closed Mondays and Fridays).",
+        "emoji": "\ud83c\udf5c",
+        "link": "https://www.north.industries/list/e954126c-0f40-4370-87ef-c34746f61828"
+      },
+      {
+        "lane": "13",
+        "title": "Afternoon in Yomitan",
+        "summary": "After the glass class, a slow afternoon at the saved caf\u00e9s and glass shop near Zakimi Castle.",
+        "note": "Saved in North: Clay coffee and gallery, Fullcafe Chateau, and Ryukyu Glass Works Umikaze.",
+        "emoji": "\u2615",
+        "link": "https://www.north.industries/list/e954126c-0f40-4370-87ef-c34746f61828"
+      },
+      {
+        "lane": "15",
+        "title": "On the drive to Naha: Awase",
+        "summary": "Shops and food in Awase and Okinawa City, on the way from Onna down to Naha.",
+        "note": "Saved in North: Gururi Awase for pork belly skewers, der burg, ReOK and Tonton House for home goods.",
+        "emoji": "\ud83c\udf62",
+        "link": "https://www.north.industries/list/e954126c-0f40-4370-87ef-c34746f61828"
+      },
+      {
+        "lane": "15",
+        "title": "Evening around Makishi",
+        "summary": "Dinner and a wander near Makishi Market and Kokusai Street, close to the Naha hotels.",
+        "note": "Saved in North: Uomaru for no-frills local sushi. Takahara Coffee and OKI ZEN are close by for the morning.",
+        "emoji": "\ud83c\udf63",
+        "link": "https://www.north.industries/list/e954126c-0f40-4370-87ef-c34746f61828"
+      }
+    ]
+  },
+  "north-fold-20261230": {"remove": ["i-north-20261229-2", "i-north-20261229-3", "i-north-20261229-5", "i-north-20261229-6", "i-north-20261229-7", "i-north-20261229-8", "i-north-20261229-9", "i-north-20261229-10", "i-north-20261229-11", "i-north-20261229-14"]},
+  "plan-2026-12-30-north-blocks": {"change": {"text": "Show Shannon's North places as neighborhood blocks", "by": "Shannon", "status": "done", "note": "Loose stretches now name a few saved places and link to North, instead of a card for every stop."}, "moves": [{"card": "i-northblocks-20261230-5", "lane": "15", "position": 3}]}
 };

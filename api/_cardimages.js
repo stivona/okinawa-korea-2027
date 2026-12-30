@@ -2,6 +2,8 @@
 // shown straight from that page's image address, with the page credited on the card's back.
 // Keyed by card id. Bump v to apply a changed picture again.
 export default {
+ "i-northblocks-20261230-2": {"image": "https://happymore.jp/wp02/wp-content/themes/happymore/images/slide01.jpg.webp", "source": "Happy More Farmers Market (official site)", "page": "https://happymore.jp/", "v": 1},
+ "i-northblocks-20261230-4": {"image": "https://static.wixstatic.com/media/734ce7_d598b59deae940a19db7edc6e3849375~mv2.jpeg/v1/fill/w_1220,h_813,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/734ce7_d598b59deae940a19db7edc6e3849375~mv2.jpeg", "source": "Clay (official site)", "page": "https://www.claycoffeeandgallery.com/", "v": 1},
  "i-north-20261229-6": {"image": "https://happymore.jp/wp02/wp-content/themes/happymore/images/slide01.jpg.webp", "source": "Happy More Farmers Market (official site)", "page": "https://happymore.jp/", "v": 1},
  "i-north-20261229-10": {"image": "https://static.wixstatic.com/media/734ce7_d598b59deae940a19db7edc6e3849375~mv2.jpeg/v1/fill/w_1220,h_813,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/734ce7_d598b59deae940a19db7edc6e3849375~mv2.jpeg", "source": "Clay (official site)", "page": "https://www.claycoffeeandgallery.com/", "v": 1},
  "i-north-20261229-11": {"image": "https://okinawa-umikaze.com/cdn/shop/files/line_oa_chat_200214_223806_4b6463c8-f776-4540-a524-215c8061faaa.jpg?v=1701560316", "source": "Ryukyu Glass Works Umikaze (official site)", "page": "http://www.okinawa-umikaze.com/", "v": 1},

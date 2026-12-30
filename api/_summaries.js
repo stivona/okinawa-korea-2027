@@ -1,6 +1,12 @@
 // One plain sentence for each card, by card id (Shannon, Dec 28: every card gets one).
 // The board copies these onto the cards; a new idea's sentence goes in _processed.js instead.
 export default {
+ "i-northblocks-20261230-1": "A loose wander through the Ikseon-dong hanok lanes, stopping at whichever of Shannon's saved spots look good.",
+ "i-northblocks-20261230-2": "Easy stops on the way north from the airport, ending at the beach near the hotel.",
+ "i-northblocks-20261230-3": "Two of Shannon's saved lunch spots near the aquarium; pick one.",
+ "i-northblocks-20261230-4": "After the glass class, a slow afternoon at the saved caf\u00e9s and glass shop near Zakimi Castle.",
+ "i-northblocks-20261230-5": "Shops and food in Awase and Okinawa City, on the way from Onna down to Naha.",
+ "i-northblocks-20261230-6": "Dinner and a wander near Makishi Market and Kokusai Street, close to the Naha hotels.",
  "i-north-20261229-1": "A small, well-loved coffee bar on the lane west of Gyeongbokgung Palace, saved by Shannon.",
  "i-north-20261229-2": "A popular Ikseon-dong bakery caf\u00e9 known for fresh salt bread, saved by Shannon.",
  "i-north-20261229-3": "A cozy restaurant in the Ikseon-dong hanok lanes, saved by Shannon.",
