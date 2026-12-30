@@ -122,11 +122,12 @@
       for (const e of entries) {
         const n = e.target;
         if (e.isIntersecting) { n.dataset.near = '1'; loadFrames(n); }
-        if (e.intersectionRatio > 0.6) count.textContent = `${Number(n.dataset.i) + 1} / ${nodes.length}`;
       }
-    }, { root: feed, rootMargin: '100% 0px 100% 0px', threshold: [0, 0.6] });
+    }, { root: feed, rootMargin: '100% 0px 100% 0px', threshold: 0 });
     nodes.forEach((n) => io.observe(n));
-    count.textContent = `1 / ${nodes.length}`;
+    const show = () => { count.textContent = `${current() + 1} / ${nodes.length}`; };
+    feed.addEventListener('scroll', show, { passive: true });
+    show();
     feed.focus({ preventScroll: true });
   }
 
