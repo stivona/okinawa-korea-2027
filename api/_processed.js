@@ -762,5 +762,6 @@ export default {
     ]
   },
   "north-fold-20261230": {"remove": ["i-north-20261229-2", "i-north-20261229-3", "i-north-20261229-5", "i-north-20261229-6", "i-north-20261229-7", "i-north-20261229-8", "i-north-20261229-9", "i-north-20261229-10", "i-north-20261229-11", "i-north-20261229-14"]},
-  "plan-2026-12-30-north-blocks": {"change": {"text": "Show Shannon's North places as neighborhood blocks", "by": "Shannon", "status": "done", "note": "Loose stretches now name a few saved places and link to North, instead of a card for every stop."}, "moves": [{"card": "i-northblocks-20261230-5", "lane": "15", "position": 3}]}
+  "plan-2026-12-30-north-blocks": {"change": {"text": "Show Shannon's North places as neighborhood blocks", "by": "Shannon", "status": "done", "note": "Loose stretches now name a few saved places and link to North, instead of a card for every stop."}, "moves": [{"card": "i-northblocks-20261230-5", "lane": "15", "position": 3}]},
+  "plan-2026-12-30-day15-order": {"change": {"text": "Order Day 15 by the drive from Onna to Naha", "by": "Claude", "status": "done", "note": "Awase comes first on the way down, then Shuri, then HUU'S near Makishi Market."}, "moves": [{"card": "i-northblocks-20261230-5", "lane": "15", "position": 1}, {"card": "i-north-20261229-13", "lane": "15", "position": 5}]}
 };
