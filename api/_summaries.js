@@ -121,5 +121,6 @@ export default {
   "i-rework-20261230-3": "Cafés in Ishigaki town, a short walk from the island ferry terminal, for coffee before the boat to Taketomi.",
   "i-rework-20261230-4": "A quick coffee near the island ferry terminal before the boat to Iriomote.",
   "i-rework-20261230-5": "The short flight from Ishigaki back to Naha, then a taxi or monorail into the city.",
-  "i-rework-20261230-6": "A cup of bukubuku tea, Okinawa's traditional frothed tea, at a Naha tea house, in place of the Kyoto tea ceremony."
+  "i-rework-20261230-6": "A cup of bukubuku tea, Okinawa's traditional frothed tea, at a Naha tea house, in place of the Kyoto tea ceremony.",
+  "i-chat-20261230-noppensan-1": "A cozy Seongsu spot with a warm, wood-framed storefront, from a TikTok Shannon shared."
 };
