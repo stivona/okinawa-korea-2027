@@ -25,7 +25,7 @@ export async function POST(request) {
     } else if (body.action === 'must') {
       result = await withBoard((b) => setMust(b, { cardId: String(body.cardId || ''), value: body.value, who }));
     } else if (body.action === 'hotel') {
-      result = await withBoard((b) => setHotel(b, { base: String(body.base || ''), index: body.index === null ? null : body.index, who }));
+      result = await withBoard((b) => setHotel(b, { base: String(body.base || ''), index: body.index === null ? null : body.index, night: body.night, who }));
     } else if (body.action === 'undo') {
       result = await withBoard((b) => undo(b, { who }));
     } else {

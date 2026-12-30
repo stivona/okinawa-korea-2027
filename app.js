@@ -284,7 +284,7 @@
             el('h3', {}, day.title),
             laneList(String(day.day)),
             day.kids ? el('p', { class: 'kids' }, day.kids) : null,
-            stayRow(base, day.day === plan.days.length)))));
+            stayRow(base, day.day, day.day === plan.days.length)))));
     }));
 
     setupDragging();
@@ -335,49 +335,104 @@
     return hotel.chosen ? { ...hotel.chosen, locked: false } : null;
   }
 
-  // The hotel anchor at the bottom of each day: the locked-in hotel as a solid card,
-  // or a few suggestions, clearly marked, until one is locked in.
-  function stayRow(base, checkOut) {
-    const hotel = base.hotel || {};
-    const chosen = chosenHotel(base);
-    const label = checkOut ? 'Check out today' : 'Tonight\u2019s hotel';
-    if (chosen) {
-      return el('div', { class: 'stay chosen' },
+  // A different hotel picked for one night, if any.
+  function nightHotel(base, day) {
+    const list = (base.hotel && base.hotel.suggestions) || [];
+    const pick = state.board && state.board.hotels ? state.board.hotels[`${base.id}@${day}`] : undefined;
+    return Number.isInteger(pick) && list[pick] ? { ...list[pick], index: pick, locked: true } : null;
+  }
+
+  // The hotel for a night: a pick for that night, else the night before's, else the stop's own.
+  function hotelForNight(base, day) {
+    let current = chosenHotel(base);
+    for (const d of state.plan.days.filter((x) => x.base === base.id && x.day <= day)) {
+      const own = nightHotel(base, d.day);
+      if (own) current = own;
+    }
+    return current;
+  }
+
+  const openNights = new Set();
+
+  // The hotel section at the bottom of each day. The first night at a stop shows the suggestions;
+  // later nights say "same as last night" with a way to add a different hotel for that night.
+  function stayRow(base, day, checkOut) {
+    const days = state.plan.days.filter((d) => d.base === base.id);
+    const first = days.length && days[0].day === day;
+    const own = nightHotel(base, day);
+    if (checkOut) {
+      const h = hotelForNight(base, day - 1);
+      return el('div', { class: 'stay same' },
         el('div', { class: 'stay-head' },
           el('span', { class: 'stay-icon', 'aria-hidden': 'true' }, '\u{1F3E8}'),
-          el('span', { class: 'stay-label' }, label),
-          el('span', { class: 'stay-badge' }, '\u2713 Locked in')),
-        hotelPhoto(chosen),
-        el('div', { class: 'stay-name' }, hotelLink(chosen)),
-        chosen.locked && !checkOut ? el('button', { type: 'button', class: 'stay-change', onclick: () => lockHotel(base, null) }, 'Change hotel') : null);
+          el('span', { class: 'stay-label' }, 'Check out today')),
+        el('span', { class: 'stay-note' }, h ? el('span', {}, 'Check out of ', hotelLink(h), '.') : 'Check out of last night\u2019s hotel.'));
     }
+    if (first) return stayPicker(base, null, false);
+    if (own) return stayChosen(base, own, day, false);
+    if (openNights.has(day)) return stayPicker(base, day, false);
+    const prev = hotelForNight(base, day - 1);
+    return el('div', { class: 'stay same' },
+      el('div', { class: 'stay-head' },
+        el('span', { class: 'stay-icon', 'aria-hidden': 'true' }, '\u{1F3E8}'),
+        el('span', { class: 'stay-label' }, 'Tonight\u2019s hotel'),
+        el('span', { class: 'stay-same-badge' }, 'Same as last night')),
+      prev ? el('div', { class: 'stay-name' }, hotelLink(prev)) : null,
+      el('button', { type: 'button', class: 'stay-change', onclick: () => { openNights.add(day); renderPlan(); } }, 'Add a new hotel for tonight'));
+  }
+
+  function stayChosen(base, chosen, day, checkOut) {
+    const label = 'Tonight\u2019s hotel';
+    return el('div', { class: 'stay chosen' },
+      el('div', { class: 'stay-head' },
+        el('span', { class: 'stay-icon', 'aria-hidden': 'true' }, '\u{1F3E8}'),
+        el('span', { class: 'stay-label' }, label),
+        el('span', { class: 'stay-badge' }, day ? '\u2713 New hotel tonight' : '\u2713 Locked in')),
+      hotelPhoto(chosen),
+      el('div', { class: 'stay-name' }, hotelLink(chosen)),
+      day ? el('button', { type: 'button', class: 'stay-change', onclick: () => lockHotel(base, null, day) }, 'Same as last night instead')
+        : (chosen.locked ? el('button', { type: 'button', class: 'stay-change', onclick: () => lockHotel(base, null) }, 'Change hotel') : null));
+  }
+
+  function stayPicker(base, day, checkOut) {
+    const hotel = base.hotel || {};
+    if (!day) {
+      const chosen = chosenHotel(base);
+      if (chosen) return stayChosen(base, chosen, null, false);
+    }
+    const label = 'Tonight\u2019s hotel';
     const list = (hotel.suggestions || []).slice(0, 3);
     return el('div', { class: 'stay open' },
       el('div', { class: 'stay-head' },
         el('span', { class: 'stay-icon', 'aria-hidden': 'true' }, '\u{1F3E8}'),
         el('span', { class: 'stay-label' }, label),
-        el('span', { class: 'stay-tbd' }, 'Not booked yet')),
-      checkOut ? el('p', { class: 'stay-note' }, `Same hotel as the other ${base.name} nights.`) :
-        el('div', { class: 'stay-swipe' },
-          el('ul', { class: 'stay-list' }, list.map((h, i) => el('li', { class: 'stay-sugg' },
-            hotelPhoto(h),
-            el('div', { class: 'stay-sugg-body' },
-              el('div', { class: 'stay-sugg-top' },
-                el('span', { class: 'sugg' }, `Suggestion ${i + 1} of ${list.length}`),
-                el('button', { type: 'button', class: 'stay-lock', onclick: () => lockHotel(base, i) }, 'Lock in')),
-              el('span', { class: 'stay-name' }, hotelLink(h)),
-              h.note ? el('span', { class: 'stay-note' }, h.note) : null)))),
-          list.length > 1 ? el('p', { class: 'stay-hint' }, 'Swipe sideways to see each one \u2192') : null));
+        el('span', { class: 'stay-tbd' }, day ? 'New hotel tonight' : 'Not booked yet')),
+      el('div', { class: 'stay-swipe' },
+        el('ul', { class: 'stay-list' }, list.map((h, i) => el('li', { class: 'stay-sugg' },
+          hotelPhoto(h),
+          el('div', { class: 'stay-sugg-body' },
+            el('div', { class: 'stay-sugg-top' },
+              el('span', { class: 'sugg' }, `Suggestion ${i + 1} of ${list.length}`),
+              el('button', { type: 'button', class: 'stay-lock', onclick: () => lockHotel(base, i, day) }, 'Lock in')),
+            el('span', { class: 'stay-name' }, hotelLink(h)),
+            h.note ? el('span', { class: 'stay-note' }, h.note) : null)))),
+        list.length > 1 ? el('p', { class: 'stay-hint' }, 'Swipe sideways to see each one \u2192') : null),
+      day ? el('button', { type: 'button', class: 'stay-change', onclick: () => { openNights.delete(day); renderPlan(); } }, 'Keep same as last night') : null);
   }
 
-  async function lockHotel(base, index) {
+  async function lockHotel(base, index, night) {
     const list = (base.hotel && base.hotel.suggestions) || [];
-    const question = index === null
-      ? `Go back to hotel suggestions for ${base.name}? Everyone will see the change.`
-      : `Lock in ${list[index].name} for all ${base.nights} nights in ${base.name}? Everyone will see it, and Undo puts it back.`;
+    const question = night
+      ? (index === null
+        ? `Set Day ${night} back to the same hotel as the night before? Everyone will see the change.`
+        : `Lock in ${list[index].name} from Day ${night} on? Everyone will see it, and Undo puts it back.`)
+      : (index === null
+        ? `Go back to hotel suggestions for ${base.name}? Everyone will see the change.`
+        : `Lock in ${list[index].name} for the ${base.name} nights? Everyone will see it, and Undo puts it back.`);
     if (!window.confirm(question)) return;
     try {
-      state.board = await boardRequest({ action: 'hotel', base: base.id, index });
+      state.board = await boardRequest(night ? { action: 'hotel', base: base.id, index, night } : { action: 'hotel', base: base.id, index });
+      if (night) openNights.delete(night);
       toast(index === null ? `Back to suggestions for ${base.name}` : `Locked in ${list[index].name}`);
     } catch (err) {
       toast(err.message, true);
@@ -388,7 +443,7 @@
 
   function hotelSummary(base) {
     const chosen = chosenHotel(base);
-    return el('p', { class: 'muted', style: 'margin:0' }, chosen ? el('span', {}, 'Staying at ', hotelLink(chosen)) : 'Hotel not booked yet. A few suggestions are at the bottom of each day.');
+    return el('p', { class: 'muted', style: 'margin:0' }, chosen ? el('span', {}, 'Staying at ', hotelLink(chosen)) : 'Hotel not booked yet. Suggestions are at the bottom of the first day here.');
   }
 
   const CHANGE_LABELS = { waiting: ['Waiting', 'wait'], done: ['Done', 'ok'], declined: ['Not doing', 'no'], needs_ok: ['Needs a decision', 'ask'] };

@@ -245,12 +245,20 @@ export function setMust(board, { cardId, value, who }) {
 }
 
 // Lock in one of a base's suggested hotels for every night there, or (index null) go back to suggestions.
-export function setHotel(board, { base, index, who }) {
+// With a night (a day number), it sets or clears a different hotel for that one night onward.
+export function setHotel(board, { base, index, who, night }) {
   const names = (plan.hotels || {})[String(base)];
   const info = (plan.bases || []).find((b) => b.id === String(base));
   if (!names || !info) return { error: 'That stay was not found. Refresh the page.' };
+  let key = String(base);
+  if (night !== undefined && night !== null) {
+    const n = Number(night);
+    const day = (plan.days || []).find((d) => d.day === n && d.base === String(base));
+    if (!day) return { error: 'That night was not found. Refresh the page.' };
+    key = `${base}@${n}`;
+  }
   if (!board.hotels) board.hotels = {};
-  const current = Number.isInteger(board.hotels[base]) ? board.hotels[base] : null;
+  const current = Number.isInteger(board.hotels[key]) ? board.hotels[key] : null;
   let want = null;
   if (index !== null && index !== undefined) {
     want = Number(index);
@@ -258,11 +266,12 @@ export function setHotel(board, { base, index, who }) {
   }
   if (current === want) return { changed: false };
   const before = snapshot(board);
-  if (want === null) delete board.hotels[base]; else board.hotels[base] = want;
+  if (want === null) delete board.hotels[key]; else board.hotels[key] = want;
   const name = clean(who, 40) || 'Someone';
+  const where = key === String(base) ? info.name : `night ${key.split('@')[1]} in ${info.name}`;
   const text = want === null
-    ? `${name} took the locked-in hotel off ${info.name}`
-    : `${name} locked in ${names[want]} for ${info.name}`;
+    ? (key === String(base) ? `${name} took the locked-in hotel off ${info.name}` : `${name} set ${where} back to the same hotel as the night before`)
+    : `${name} locked in ${names[want]} for ${where}`;
   remember(board, name, text, before);
   return { changed: true };
 }
