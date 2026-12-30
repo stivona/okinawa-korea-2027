@@ -1,6 +1,7 @@
 // One plain sentence for each card, by card id (Shannon, Dec 28: every card gets one).
 // The board copies these onto the cards; a new idea's sentence goes in _processed.js instead.
 export default {
+ "i-my6ogncq-dc0ceb9c": "A group's TikTok of their Okinawa stops: Churaumi Aquarium, Tsuboya pottery street, Heiwadori arcade, Kokusai Street, Gyokusendo Cave at Okinawa World and the Urashima dinner theater.",
  "i-split-20261230-1": "A guided day tour to the border between North and South Korea, with lookouts and the old tunnels.",
  "i-split-20261230-2": "Korea's biggest theme park, about an hour south of Seoul, with rides, a zoo and big seasonal gardens.",
  "i-split-20261230-3": "Calm resort beaches along the Onna coast, like Moon Beach and Tiger Beach.",
@@ -99,7 +100,6 @@ export default {
  "i-my6o0hkd-91ec5a1c": "Time in the water to see coral, colorful fish and maybe sea turtles.",
  "i-my6o259a-e3024834": "A TikTok of a day eating only traditional Okinawan dishes, like Okinawa soba.",
  "i-my6o3he9-994c5058": "A cozy little inn in Nanjo, in Okinawa's quiet south, with a lounge around a sunken hearth.",
- "i-my6ogncq-dc0ceb9c": "A TikTok roundup of one group's favorite spots on Okinawa's main island.",
  "i-my6ogwuh-df00fd5a": "A TikTok photo post on four areas to stay in Okinawa, with hotel picks for each.",
  "i-my6oh6hl-d9733dbe": "A TikTok food tour of Okinawa that starts at Yakitori Parlor Gou in Naha.",
  "i-my6ohfu6-ed3c7c38": "A TikTok of a Seoul day with a massage, Gwangjang Market and shopping in Dongdaemun and Myeongdong.",

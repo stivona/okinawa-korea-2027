@@ -2,6 +2,7 @@
 // shown straight from that page's image address, with the page credited on the card's back.
 // Keyed by card id. Bump v to apply a changed picture again.
 export default {
+ "i-my6ogncq-dc0ceb9c": {"image": "https://res-1.cloudinary.com/jnto/image/upload/w_1000,h_667,c_fill,f_auto,fl_lossy,q_auto/v1648108505/okinawa/H_00376_001", "source": "Japan National Tourism Organization", "page": "https://www.japan.travel/en/spot/581/", "v": 1},
  "i-split-20261230-1": {"image": "https://tong.visitkorea.or.kr/cms/resource_etc/66/3578166_image2_1.jpg", "source": "VISITKOREA", "page": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=139771", "v": 1},
  "i-split-20261230-2": {"image": "https://tong.visitkorea.or.kr/cms/resource/28/3095328_image2_1.jpg", "source": "VISITKOREA", "page": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=111173&menuSn=351", "v": 1},
  "i-split-20261230-3": {"image": "https://visitokinawajapan.com/wp-content/uploads/2026/08/moon-beach_img1-1024x665.webp", "source": "Visit Okinawa Japan", "page": "https://visitokinawajapan.com/discover/beach-information/moon-beach/", "v": 1},
