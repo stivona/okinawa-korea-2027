@@ -31,7 +31,7 @@
     return null;
   }
 
-  // One feed in day order: photos of the places on the plan and the social media posts people shared.
+  // One feed in day order: only the social media posts and photos people shared.
   function collect(plan, board) {
     const out = [];
     const dayTitle = {};
@@ -42,18 +42,19 @@
         const c = board.cards[id];
         if (!c) continue;
         const video = c.link ? videoOf(c.link) : null;
-        // Only photos of the places themselves and social media posts: a card whose link goes to a
-        // restaurant, shop, hotel, map or booking page stays on the plan but not in this feed.
-        if (!video && (!c.image || c.link)) continue;
-        if (!video && /(^|[^a-z])(caf[e\u00e9]|coffee|restaurant|lunch|dinner|breakfast)(?![a-z])/i.test(c.title || '')) continue;
-        out.push({ title: c.title, summary: c.summary, image: c.image, link: c.link, video, credit: c.credit, emoji: c.emoji, lane, where: lane === 'inbox' ? 'Waiting for a day' : `Day ${lane} \u00b7 ${dayTitle[lane] || ''}`, by: c.source === 'idea' ? c.by : null });
+        // Only what people shared: social media posts, and photos someone sent in as a link.
+        // Place cards keep their pictures on the plan, but those stock photos stay out of this feed.
+        const sharedPhoto = !video && c.source === 'idea' && /\.(jpe?g|png|webp|gif|heic)(\?|$)/i.test(c.link || '');
+        if (!video && !sharedPhoto) continue;
+        out.push({ title: c.title, summary: c.summary, image: sharedPhoto ? c.link : null, link: c.link, video, credit: null, emoji: c.emoji, lane, where: lane === 'inbox' ? 'Waiting for a day' : `Day ${lane} \u00b7 ${dayTitle[lane] || ''}`, by: c.source === 'idea' ? c.by : null });
       }
     }
     return out;
   }
 
   function tile(item) {
-    return el('div', { class: `reel-tile ${item.video ? item.video.kind : ''}` }, el('span', {}, item.emoji || '\u{1F338}'));
+    return el('div', { class: `reel-tile ${item.video ? item.video.kind : ''}` }, el('span', {}, item.emoji || '\u{1F338}'),
+      item.video ? el('p', { class: 'reel-tile-note' }, item.video.kind === 'tiktok' ? 'A TikTok photo post. Open it on TikTok to see the photos.' : 'Open the post to see it.') : null);
   }
 
   function mediaFor(item) {

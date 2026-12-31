@@ -28,3 +28,6 @@ html, body { margin: 0; height: 100%; background: #000; color: #fff; font-family
 @media (min-width: 800px) {
   .is-video .reel-info { max-width: 640px; margin: 0 auto; width: 100%; }
 }
+
+.reel-tile { flex-direction: column; gap: 14px; }
+.reel-tile-note { font-size: 1rem; color: rgba(255,255,255,.8); max-width: 260px; text-align: center; margin: 0; line-height: 1.4; }
