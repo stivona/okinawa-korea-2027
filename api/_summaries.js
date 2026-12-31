@@ -126,5 +126,6 @@ export default {
   "i-chat-20261230-cafes5-1": "A TikTok café-hopping roundup of five Korean cafés, with matcha desserts and fancy coffee drinks.",
   "i-chat-20261230-collins-1": "A cute little Bukchon shop with unusual Korean souvenirs, like salt-bread-scented gifts, from a TikTok Shannon shared.",
   "i-chat-20261230-hair-1": "An English-speaking Cheongdam salon that cuts wavy and curly hair, for long layers and curtain bangs plus a head spa in one visit.",
-  "i-chat-20261230-hair2-1": "An English-speaking salon by Hongdae known for wavy and curly hair, for long layers and curtain bangs plus a head spa."
+  "i-chat-20261230-hair2-1": "An English-speaking salon by Hongdae known for wavy and curly hair, for long layers and curtain bangs plus a head spa.",
+  "i-chat-20261231-kingyo-1": "A glowing goldfish museum with dreamy light displays and a stamp rally, from a TikTok Shannon shared."
 };
