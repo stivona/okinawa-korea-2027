@@ -258,5 +258,6 @@ export default {
  "i-my9l4tt0-8baa7506": {"image": "https://static.gltjp.com/glt/data/directory/20000/19537/20260928_161746_6d6c2254_w1920.webp", "source": "GLTJP", "page": "https://www.gltjp.com/en/directory/item/19537/", "v": 1},
  "i-my9l4s2e-6a8dc67c": {"image": "https://www.kanpai-japan.com/sites/default/files/uploads/2021/06/iriomote-okinawa-10.jpg", "source": "Kanpai", "page": "https://www.kanpai-japan.com/okinawa/iriomote", "v": 1},
  "i-my9l4tfk-524be651": {"image": "https://img-cdn.veltra.com/ptr/20241016025637_2076725766_17346_0.jpg?width=800", "source": "VELTRA", "page": "https://veltra.com/en/asia/japan/okinawa/okinawa_main_island/a/191972", "v": 1},
- "i-chat-20261231-kingyo-1": {"image": "https://assets.hldycdn.com/62007ff2-553d-4c16-b2a2-cf998163f2d0.jpeg", "source": "Have a Good Holiday", "page": "https://haveagood-holiday.com/en/articles/okinawa-kingyo-museum-shurijo-zone-ashibina-2026", "v": 1}
+ "i-chat-20261231-kingyo-1": {"image": "https://assets.hldycdn.com/62007ff2-553d-4c16-b2a2-cf998163f2d0.jpeg", "source": "Have a Good Holiday", "page": "https://haveagood-holiday.com/en/articles/okinawa-kingyo-museum-shurijo-zone-ashibina-2026", "v": 1},
+ "i-chat-20261231-nails-1": {"image": "https://cf.creatrip.com/original/spot/14683/u6macbbvmaapiyl10q7yzoda68z04fc9.jpg?d=1300x700&q=75&f=webp", "source": "Creatrip", "page": "https://creatrip.com/en/spot/14683", "v": 1}
 };
