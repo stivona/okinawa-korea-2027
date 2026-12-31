@@ -129,6 +129,13 @@ function applyProcessed(board) {
         const t = clean(text, 160);
         if (t) board.cards[id].note = t; else delete board.cards[id].note;
       }
+      // New wording for card titles, when a title turned out wrong.
+      if (p.titles && typeof p.titles === 'object') {
+        for (const [id, text] of Object.entries(p.titles)) {
+          const t = clean(text, 120);
+          if (board.cards[id] && t) board.cards[id].title = t;
+        }
+      }
     } else if (Array.isArray(p.remove)) {
       // Cards folded into something else leave the board.
       for (const id of p.remove.slice(0, 40)) {

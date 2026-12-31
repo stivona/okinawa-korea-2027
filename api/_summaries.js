@@ -101,7 +101,7 @@ export default {
  "i-my6o259a-e3024834": "A TikTok of a day eating only traditional Okinawan dishes, like Okinawa soba.",
  "i-my6o3he9-994c5058": "A cozy little inn in Nanjo, in Okinawa's quiet south, with a lounge around a sunken hearth.",
  "i-my6ogwuh-df00fd5a": "A TikTok photo post on four areas to stay in Okinawa, with hotel picks for each.",
- "i-my6oh6hl-d9733dbe": "A TikTok food tour of Okinawa that starts at Yakitori Parlor Gou in Naha.",
+ "i-my6oh6hl-d9733dbe": "A TikTok of five Okinawa food finds, from onigiri in Naha to soba in Motobu.",
  "i-my6ohfu6-ed3c7c38": "A TikTok of a Seoul day with a massage, Gwangjang Market and shopping in Dongdaemun and Myeongdong.",
  "i-my6ou3pa-f3d3aace": "A multi-floor Gentle Monster eyewear store in Seongsu that feels like an art show.",
   "i-my9l4rcf-d66ff0cc": "A short workshop where you pick an oyster, open it yourself and keep the pearl inside, Austin's wish for the trip.",
@@ -129,5 +129,9 @@ export default {
   "i-chat-20261230-hair2-1": "An English-speaking salon by Hongdae known for wavy and curly hair, for long layers and curtain bangs plus a head spa.",
   "i-chat-20261231-kingyo-1": "A glowing goldfish museum with dreamy light displays and a stamp rally, from a TikTok Shannon shared.",
   "i-chat-20261231-nails-1": "A Gangnam nail salon near COEX whose gel is described as gentle on natural nails and long-lasting.",
-  "i-chat-20261231-enoki-1": "An Okinawa nail artist who hand-paints bingata patterns on nails."
+  "i-chat-20261231-enoki-1": "An Okinawa nail artist who hand-paints bingata patterns on nails.",
+  "i-chat-20261231-tt-1": "A dessert café in Mapo near Hongdae, known for a mango-shaped dessert.",
+  "i-chat-20261231-tt-2": "Seoul's big traditional market, with street food like crispy pancakes.",
+  "i-chat-20261231-tt-3": "A Seongsu café known for its salt bread and coffee.",
+  "i-chat-20261231-tt-4": "A small Okinawa soba shop in Motobu, near the aquarium."
 };
