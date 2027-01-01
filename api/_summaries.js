@@ -133,5 +133,6 @@ export default {
   "i-chat-20261231-tt-1": "A dessert café in Mapo near Hongdae, known for a mango-shaped dessert.",
   "i-chat-20261231-tt-2": "Seoul's big traditional market, with street food like crispy pancakes.",
   "i-chat-20261231-tt-3": "A Seongsu café known for its salt bread and coffee.",
-  "i-chat-20261231-tt-4": "A small Okinawa soba shop in Motobu, near the aquarium."
+  "i-chat-20261231-tt-4": "A small Okinawa soba shop in Motobu, near the aquarium.",
+  "i-chat-20270101-juno-1": "A Hongdae branch of a big Korean salon chain, where the TikTok's stylist cut long layers and curtain bangs."
 };
