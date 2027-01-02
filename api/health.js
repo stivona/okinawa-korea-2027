@@ -15,8 +15,6 @@ export async function GET() {
     return Response.json({ ok: Boolean(back && back.stamp === stamp) }, { headers: { 'Cache-Control': 'no-store' } });
   } catch (err) {
     console.error('health check failed', err);
-    // TEMP (Sunny, 2027-01-02): show why the storage check failed so it can be fixed remotely.
-    const detail = `${err && err.name ? err.name : 'Error'}: ${err && err.message ? err.message : String(err)}`.slice(0, 400);
-    return Response.json({ ok: false, detail }, { status: 500, headers: { 'Cache-Control': 'no-store' } });
+    return Response.json({ ok: false }, { status: 500, headers: { 'Cache-Control': 'no-store' } });
   }
 }
